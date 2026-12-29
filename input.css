@@ -1,3 +1,56 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+@layer base {
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+
+  :focus-visible {
+    outline: 3px solid theme("colors.blue-deep");
+    outline-offset: 3px;
+  }
+
+  /* Fields draw their own focus ring */
+  input:focus-visible,
+  textarea:focus-visible {
+    outline: none;
+  }
+
+  ::selection {
+    background: theme("colors.teal-soft / 40%");
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    ::before,
+    ::after {
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+@layer components {
+  .hero-section {
+    @apply md:min-h-[620px];
+  }
+
+  .cta-button {
+    @apply inline-block rounded-xl bg-gradient-to-r from-teal-deep to-blue-deep text-center font-semibold text-white transition duration-300;
+  }
+
+  .cta-button:hover {
+    @apply scale-[1.02] shadow-xl;
+  }
+
+  .cta-button:active {
+    @apply scale-100 shadow-md;
+  }
+
+  .cta-button:disabled {
+    @apply scale-100 cursor-wait opacity-70 shadow-none;
+  }
+}

@@ -1,41 +1,39 @@
 document.addEventListener("DOMContentLoaded", function () {
+  const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
   // Mobile menu functionality
   const mobileMenuBtn = document.getElementById("mobileMenuBtn");
   const mobileMenu = document.getElementById("mobileMenu");
   const closeMobileMenu = document.getElementById("closeMobileMenu");
-  const mobileMenuLinks = document.querySelectorAll(".mobile-menu-link");
 
   if (mobileMenuBtn && mobileMenu) {
-    mobileMenuBtn.addEventListener("click", function () {
-      mobileMenu.classList.remove("hidden");
-      document.body.style.overflow = "hidden";
+    const setMenu = (open) => {
+      mobileMenu.classList.toggle("hidden", !open);
+      document.body.style.overflow = open ? "hidden" : "";
+      mobileMenuBtn.setAttribute("aria-expanded", String(open));
+      (open ? closeMobileMenu : mobileMenuBtn).focus();
+    };
+
+    mobileMenuBtn.addEventListener("click", () => setMenu(true));
+    closeMobileMenu.addEventListener("click", () => setMenu(false));
+    document.querySelectorAll(".mobile-menu-link").forEach((link) => {
+      link.addEventListener("click", () => setMenu(false));
     });
 
-    closeMobileMenu.addEventListener("click", function () {
-      mobileMenu.classList.add("hidden");
-      document.body.style.overflow = "auto";
-    });
-
-    mobileMenuLinks.forEach((link) => {
-      link.addEventListener("click", function () {
-        mobileMenu.classList.add("hidden");
-        document.body.style.overflow = "auto";
-      });
+    mobileMenu.addEventListener("keydown", (e) => {
+      if (e.key === "Escape") setMenu(false);
+      if (e.key !== "Tab") return;
+      // Keep keyboard focus inside the open menu
+      const items = mobileMenu.querySelectorAll("a, button");
+      const edge = e.shiftKey ? items[0] : items[items.length - 1];
+      if (document.activeElement === edge) {
+        e.preventDefault();
+        (e.shiftKey ? items[items.length - 1] : items[0]).focus();
+      }
     });
   }
 
-  const buttons = document.querySelectorAll("button");
   const links = document.querySelectorAll('a[href^="#"]');
-
-  buttons.forEach((button) => {
-    button.addEventListener("mouseenter", function () {
-      this.style.transform = "scale(1.05)";
-    });
-
-    button.addEventListener("mouseleave", function () {
-      this.style.transform = "scale(1)";
-    });
-  });
 
   links.forEach((link) => {
     link.addEventListener("click", function (e) {
@@ -47,7 +45,7 @@ document.addEventListener("DOMContentLoaded", function () {
         const targetPosition = targetSection.offsetTop - headerHeight - 20;
         window.scrollTo({
           top: targetPosition,
-          behavior: "smooth",
+          behavior: reduceMotion ? "auto" : "smooth",
         });
       }
     });
@@ -56,97 +54,62 @@ document.addEventListener("DOMContentLoaded", function () {
   // Form submission handling
   const form = document.querySelector('form[action*="web3forms.com"]');
   if (form) {
+    const submitBtn = document.getElementById("submitBtn");
+    const btnText = document.getElementById("btnText");
+    const btnLoading = document.getElementById("btnLoading");
+    const formMessage = document.getElementById("formMessage");
+    const successMessage = document.getElementById("successMessage");
+    const errorMessage = document.getElementById("errorMessage");
+
+    const setLoading = (loading) => {
+      submitBtn.disabled = loading;
+      btnText.classList.toggle("hidden", loading);
+      btnLoading.classList.toggle("hidden", !loading);
+    };
+
+    // The result stays on screen until the next submission
+    const showResult = (success) => {
+      formMessage.classList.remove("hidden");
+      successMessage.classList.toggle("hidden", !success);
+      errorMessage.classList.toggle("hidden", success);
+      formMessage.scrollIntoView({ behavior: reduceMotion ? "auto" : "smooth", block: "nearest" });
+    };
+
     form.addEventListener("submit", async function (e) {
       e.preventDefault();
+      formMessage.classList.add("hidden");
+      setLoading(true);
 
-      const submitBtn = document.getElementById("submitBtn");
-      const btnText = document.getElementById("btnText");
-      const btnLoading = document.getElementById("btnLoading");
-      const formMessage = document.getElementById("formMessage");
-      const successMessage = document.getElementById("successMessage");
-      const errorMessage = document.getElementById("errorMessage");
-
-      // Show loading state
-      submitBtn.disabled = true;
-      btnText.classList.add("hidden");
-      btnLoading.classList.remove("hidden");
-
+      let success = false;
       try {
-        const formData = new FormData(form);
-        const object = Object.fromEntries(formData);
-        const json = JSON.stringify(object);
-
         const response = await fetch(form.action, {
           method: "POST",
-          body: json,
+          body: JSON.stringify(Object.fromEntries(new FormData(form))),
           headers: {
             "Content-Type": "application/json",
             Accept: "application/json",
           },
         });
-
         const data = await response.json();
-
-        // Reset button state
-        submitBtn.disabled = false;
-        btnText.classList.remove("hidden");
-        btnLoading.classList.add("hidden");
-
-        if (response.ok && data.success) {
-          // Track Google Ads conversion
-          if (typeof gtag === "function") {
-            gtag("event", "conversion", { send_to: "AW-17850232654/NZbcCITggdwbEM7e079C" });
-          }
-
-          // Show success message
-          formMessage.classList.remove("hidden");
-          successMessage.classList.remove("hidden");
-          errorMessage.classList.add("hidden");
-
-          // Reset form
-          form.reset();
-
-          // Scroll to message
-          formMessage.scrollIntoView({ behavior: "smooth", block: "nearest" });
-
-          // Hide message after 5 seconds
-          setTimeout(() => {
-            formMessage.classList.add("hidden");
-            successMessage.classList.add("hidden");
-          }, 5000);
-        } else {
-          // Show error message
-          formMessage.classList.remove("hidden");
-          errorMessage.classList.remove("hidden");
-          successMessage.classList.add("hidden");
-          formMessage.scrollIntoView({ behavior: "smooth", block: "nearest" });
-          setTimeout(() => {
-            formMessage.classList.add("hidden");
-            errorMessage.classList.add("hidden");
-          }, 5000);
-        }
+        success = response.ok && data.success;
       } catch (error) {
-        // Reset button state
-        submitBtn.disabled = false;
-        btnText.classList.remove("hidden");
-        btnLoading.classList.add("hidden");
-
-        // Show error message
-        formMessage.classList.remove("hidden");
-        errorMessage.classList.remove("hidden");
-        successMessage.classList.add("hidden");
-
-        // Scroll to message
-        formMessage.scrollIntoView({ behavior: "smooth", block: "nearest" });
-
-        // Hide message after 5 seconds
-        setTimeout(() => {
-          formMessage.classList.add("hidden");
-          errorMessage.classList.add("hidden");
-        }, 5000);
+        success = false;
       }
+
+      setLoading(false);
+      if (success) {
+        // Track Google Ads conversion
+        if (typeof gtag === "function") {
+          gtag("event", "conversion", { send_to: "AW-17850232654/NZbcCITggdwbEM7e079C" });
+        }
+        form.reset();
+      }
+      showResult(success);
     });
   }
+
+  // Reveal sections on scroll; content already on screen is never hidden
+  if (reduceMotion) return;
 
   const observerOptions = {
     threshold: 0.1,
@@ -164,6 +127,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
   const animatedElements = document.querySelectorAll(".grid > div, .space-y-8 > div");
   animatedElements.forEach((el) => {
+    if (el.getBoundingClientRect().top < window.innerHeight) return;
     el.style.opacity = "0";
     el.style.transform = "translateY(20px)";
     el.style.transition = "all 0.6s ease-out";
