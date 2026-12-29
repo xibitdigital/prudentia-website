@@ -33,7 +33,7 @@ document.addEventListener("DOMContentLoaded", function () {
     });
   }
 
-  const links = document.querySelectorAll('a[href^="#"]');
+  const links = document.querySelectorAll('a[href^="#"]:not(.skip-link)');
 
   links.forEach((link) => {
     link.addEventListener("click", function (e) {
@@ -42,7 +42,7 @@ document.addEventListener("DOMContentLoaded", function () {
       const targetSection = document.querySelector(targetId);
       if (targetSection) {
         const headerHeight = document.getElementById("header").offsetHeight;
-        const targetPosition = targetSection.offsetTop - headerHeight - 20;
+        const targetPosition = targetSection.offsetTop - headerHeight + 1;
         window.scrollTo({
           top: targetPosition,
           behavior: reduceMotion ? "auto" : "smooth",
@@ -108,29 +108,142 @@ document.addEventListener("DOMContentLoaded", function () {
     });
   }
 
-  // Reveal sections on scroll; content already on screen is never hidden
-  if (reduceMotion) return;
+  // Client experiences: one large quote and two smaller ones, taking turns
+  const carousel = document.querySelector(".carousel");
+  if (carousel) {
+    const quotes = carousel.querySelector(".quotes");
+    const toggle = carousel.querySelector('[data-quote="toggle"]');
+    const now = carousel.querySelector('[data-quote="now"]');
+    const count = quotes.children.length;
+    let index = 0;
+    let timer;
+    let swap;
+    let stopped = reduceMotion;
+    let focused = false;
+    let visible = false;
 
-  const observerOptions = {
-    threshold: 0.1,
-    rootMargin: "0px 0px -50px 0px",
-  };
+    const turn = (step) => {
+      if (step > 0) quotes.append(quotes.firstElementChild);
+      else quotes.prepend(quotes.lastElementChild);
+    };
 
-  const observer = new IntersectionObserver(function (entries) {
-    entries.forEach((entry) => {
-      if (entry.isIntersecting) {
-        entry.target.style.opacity = "1";
-        entry.target.style.transform = "translateY(0)";
+    // Reserve room for the tallest arrangement so the page below never moves
+    const reserve = () => {
+      quotes.style.minHeight = "";
+      let tallest = 0;
+      for (let i = 0; i < count; i++) {
+        tallest = Math.max(tallest, quotes.offsetHeight);
+        turn(1);
       }
-    });
-  }, observerOptions);
+      quotes.style.minHeight = `${tallest}px`;
+    };
 
-  const animatedElements = document.querySelectorAll(".grid > div, .space-y-8 > div");
-  animatedElements.forEach((el) => {
-    if (el.getBoundingClientRect().top < window.innerHeight) return;
-    el.style.opacity = "0";
-    el.style.transform = "translateY(20px)";
-    el.style.transition = "all 0.6s ease-out";
-    observer.observe(el);
-  });
+    const show = (step) => {
+      clearTimeout(swap);
+      index = (index + step + count) % count;
+      now.textContent = index + 1;
+      const change = () => {
+        turn(step);
+        quotes.classList.remove("is-changing");
+      };
+      if (reduceMotion) return change();
+      quotes.classList.add("is-changing");
+      swap = setTimeout(change, 350);
+    };
+
+    // Eight seconds each; on phones, where one quote shows alone, longer ones get a little more
+    const schedule = () => {
+      clearTimeout(timer);
+      if (stopped || focused || !visible || document.hidden) return;
+      const alone = !quotes.children[1].offsetHeight;
+      const words = quotes.firstElementChild.textContent.trim().split(/\s+/).length;
+      timer = setTimeout(
+        () => {
+          show(1);
+          setTimeout(schedule, 400);
+        },
+        alone ? 6000 + words * 100 : 8000
+      );
+    };
+
+    const setStopped = (value) => {
+      stopped = value;
+      toggle.classList.toggle("is-stopped", stopped);
+      toggle.setAttribute("aria-label", stopped ? "Play rotation" : "Pause rotation");
+      quotes.setAttribute("aria-live", stopped ? "polite" : "off");
+      schedule();
+    };
+
+    const step = (direction) => {
+      if (quotes.classList.contains("is-changing")) return;
+      show(direction);
+      schedule();
+    };
+
+    carousel.querySelector('[data-quote="prev"]').addEventListener("click", () => step(-1));
+    carousel.querySelector('[data-quote="next"]').addEventListener("click", () => step(1));
+    toggle.addEventListener("click", () => {
+      focused = false;
+      setStopped(!stopped);
+    });
+
+    carousel.addEventListener("focusin", (event) => {
+      focused = event.target.matches(":focus-visible");
+      schedule();
+    });
+    carousel.addEventListener("focusout", () => {
+      focused = false;
+      schedule();
+    });
+    document.addEventListener("visibilitychange", schedule);
+
+    let startX;
+    let startY;
+    quotes.addEventListener(
+      "touchstart",
+      (event) => {
+        startX = event.touches[0].clientX;
+        startY = event.touches[0].clientY;
+      },
+      { passive: true }
+    );
+    quotes.addEventListener(
+      "touchend",
+      (event) => {
+        const x = event.changedTouches[0].clientX - startX;
+        const y = event.changedTouches[0].clientY - startY;
+        if (Math.abs(x) > 48 && Math.abs(x) > Math.abs(y) * 1.5) step(x < 0 ? 1 : -1);
+      },
+      { passive: true }
+    );
+
+    new IntersectionObserver((entries) => {
+      visible = entries[entries.length - 1].isIntersecting;
+      schedule();
+    }).observe(quotes);
+
+    let width;
+    new ResizeObserver(() => {
+      if (quotes.offsetWidth === width) return;
+      width = quotes.offsetWidth;
+      reserve();
+    }).observe(quotes);
+    if (document.fonts) document.fonts.ready.then(reserve);
+    setStopped(stopped);
+  }
+
+  // The CBT diagram draws its connections the first time it scrolls into view
+  const diagram = document.querySelector(".cbt");
+  if (!diagram || reduceMotion || diagram.getBoundingClientRect().top < window.innerHeight) return;
+
+  diagram.classList.add("wait");
+  const observer = new IntersectionObserver(
+    (entries) => {
+      if (!entries.some((entry) => entry.isIntersecting)) return;
+      diagram.classList.remove("wait");
+      observer.disconnect();
+    },
+    { threshold: 0.4 }
+  );
+  observer.observe(diagram);
 });

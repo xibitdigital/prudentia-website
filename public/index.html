@@ -57,23 +57,8 @@
 
       gtag("config", "AW-17850232654");
     </script>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link rel="stylesheet" href="fa.css" />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;display=swap"
-      rel="stylesheet"
-    />
-    <script>
-      window.FontAwesomeConfig = { autoReplaceSvg: "nest" };
-    </script>
-    <script
-      src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/js/all.min.js"
-      crossorigin="anonymous"
-      referrerpolicy="no-referrer"
-      defer
-    ></script>
-    <link rel="stylesheet" href="tailwind.css?v=2" />
+    <link rel="preload" href="fonts/inter.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="tailwind.css?v=3" />
 
     <!-- JSON-LD Structured Data -->
     <script type="application/ld+json">
@@ -239,11 +224,11 @@
             },
             {
               "@type": "Offer",
-              "name": "Couples Therapy - Initial Assessment (60 mins)",
+              "name": "Couples Therapy - Initial Assessment (50 mins)",
               "priceCurrency": "GBP",
               "priceSpecification": {
                 "@type": "UnitPriceSpecification",
-                "price": "150",
+                "price": "165",
                 "priceCurrency": "GBP",
                 "unitText": "session"
               },
@@ -256,7 +241,7 @@
             },
             {
               "@type": "Offer",
-              "name": "Couples Therapy - Ongoing Session (60 mins)",
+              "name": "Couples Therapy - Ongoing Session (50 mins)",
               "priceCurrency": "GBP",
               "priceSpecification": {
                 "@type": "UnitPriceSpecification",
@@ -353,90 +338,58 @@
       }
     </script>
   </head>
-  <body class="font-inter bg-warm-white" data-new-gr-c-s-check-loaded="14.1257.0" data-gr-ext-installed="">
-    <header id="header" class="fixed top-0 left-0 right-0 z-50 bg-white/95 backdrop-blur-sm border-b border-gray-100">
-      <div class="max-w-7xl mx-auto px-6 py-4">
-        <div class="flex items-center justify-between">
-          <a href="/">
-            <img
-              src="prudentia-logo.svg?v=3"
-              alt="Prudentia Psychological Services - CBT Therapy London"
-              class="h-12 lg:h-16 w-auto"
-              width="266"
-              height="78"
-            />
-          </a>
-          <nav class="hidden lg:flex items-center space-x-8">
-            <a
-              href="#services"
-              class="text-gray-700 hover:text-teal-deep transition-colors duration-300 font-medium cursor-pointer"
-              >What I Do</a
-            >
-            <a
-              href="#approach"
-              class="text-gray-700 hover:text-teal-deep transition-colors duration-300 font-medium cursor-pointer"
-              >My Approach</a
-            >
-            <a
-              href="#testimonials"
-              class="text-gray-700 hover:text-teal-deep transition-colors duration-300 font-medium cursor-pointer"
-              >Testimonials</a
-            >
-            <a
-              href="#pricing"
-              class="text-gray-700 hover:text-teal-deep transition-colors duration-300 font-medium cursor-pointer"
-              >Pricing</a
-            >
-            <a
-              href="#contact"
-              class="text-gray-700 hover:text-teal-deep transition-colors duration-300 font-medium cursor-pointer"
-              >Contact</a
-            >
-            <a href="#contact" class="cta-button px-6 py-2"> Free Consultation </a>
-          </nav>
-          <button
+  <body class="page">
+    <a href="#main-content" class="skip-link">Skip to content</a>
+    <header id="header" class="site-head">
+      <div class="wrap">
+        <a href="/"
+          ><img
+            src="prudentia-logo.svg?v=3"
+            alt="Prudentia Psychological Services - CBT Therapy London"
+            width="266"
+            height="78"
+        /></a>
+        <nav class="site-nav hidden lg:flex ml-auto" aria-label="Main">
+          <a href="#services">How I can help</a><a href="#approach">How I work</a
+          ><a href="#testimonials">Testimonials</a><a href="#pricing">Pricing</a><a href="#contact">Contact</a>
+        </nav>
+        <div class="head-end has-menu lg:ml-0 lg:pl-3">
+          <a href="#contact" class="cta-button small">Free Consultation</a
+          ><button
             id="mobileMenuBtn"
             type="button"
-            class="lg:hidden -mr-3 flex h-11 w-11 items-center justify-center text-gray-700"
+            class="menu-btn lg:hidden"
             aria-label="Open menu"
             aria-expanded="false"
             aria-controls="mobileMenu"
           >
-            <i class="text-xl" data-fa-i2svg=""
-              ><svg
-                class="svg-inline--fa fa-bars"
-                aria-hidden="true"
-                focusable="false"
-                data-prefix="fas"
-                data-icon="bars"
-                role="img"
-                xmlns="http://www.w3.org/2000/svg"
-                viewBox="0 0 448 512"
-                data-fa-i2svg=""
-              >
-                <path
-                  fill="currentColor"
-                  d="M0 96C0 78.3 14.3 64 32 64H416c17.7 0 32 14.3 32 32s-14.3 32-32 32H32C14.3 128 0 113.7 0 96zM0 256c0-17.7 14.3-32 32-32H416c17.7 0 32 14.3 32 32s-14.3 32-32 32H32c-17.7 0-32-14.3-32-32zM448 416c0 17.7-14.3 32-32 32H32c-17.7 0-32-14.3-32-32s14.3-32 32-32H416c17.7 0 32 14.3 32 32z"
-                ></path></svg
-            ></i>
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.25"
+              stroke-linecap="round"
+              aria-hidden="true"
+            >
+              <path d="M3 6.5h18M3 12h18M3 17.5h18" />
+            </svg>
           </button>
         </div>
       </div>
     </header>
-
     <!-- Mobile Menu -->
     <div
       id="mobileMenu"
       role="dialog"
       aria-modal="true"
       aria-label="Menu"
-      class="hidden fixed top-0 left-0 right-0 bottom-0 bg-gray-900/95 z-[60] lg:hidden"
+      class="deep hidden fixed inset-0 z-[60] overflow-y-auto lg:hidden"
     >
-      <div class="flex flex-col items-center justify-center h-full space-y-6">
+      <div class="flex min-h-full flex-col items-center justify-center gap-5 py-16">
         <button
           id="closeMobileMenu"
           type="button"
-          class="absolute top-3.5 right-3 flex h-11 w-11 items-center justify-center text-white hover:text-teal-soft transition-colors"
+          class="absolute right-3 top-3 flex h-11 w-11 items-center justify-center text-white"
           aria-label="Close menu"
         >
           <svg
@@ -451,1648 +404,572 @@
             <path d="M5 5l14 14M19 5L5 19" />
           </svg>
         </button>
-        <a
-          href="#services"
-          class="text-white text-2xl font-medium hover:text-teal-soft transition-colors mobile-menu-link"
-          >What I Do</a
-        >
-        <a
-          href="#approach"
-          class="text-white text-2xl font-medium hover:text-teal-soft transition-colors mobile-menu-link"
-          >My Approach</a
-        >
-        <a
-          href="#testimonials"
-          class="text-white text-2xl font-medium hover:text-teal-soft transition-colors mobile-menu-link"
-          >Testimonials</a
-        >
-        <a
-          href="#pricing"
-          class="text-white text-2xl font-medium hover:text-teal-soft transition-colors mobile-menu-link"
-          >Pricing</a
-        >
-        <a
-          href="#contact"
-          class="text-white text-2xl font-medium hover:text-teal-soft transition-colors mobile-menu-link"
-          >Contact</a
-        >
-        <a href="#contact" class="cta-button px-8 py-3 mobile-menu-link"> Free Consultation </a>
+        <a href="#services" class="mobile-menu-link py-1 text-2xl font-medium text-white">How I can help</a
+        ><a href="#approach" class="mobile-menu-link py-1 text-2xl font-medium text-white">How I work</a
+        ><a href="#testimonials" class="mobile-menu-link py-1 text-2xl font-medium text-white">Testimonials</a
+        ><a href="#pricing" class="mobile-menu-link py-1 text-2xl font-medium text-white">Pricing</a
+        ><a href="#contact" class="mobile-menu-link py-1 text-2xl font-medium text-white">Contact</a
+        ><a href="#contact" class="cta-button mobile-menu-link mt-3">Free Consultation</a>
       </div>
     </div>
 
-    <main id="main-content">
-      <section
-        id="hero"
-        class="hero-section pt-28 pb-16 lg:pb-12 bg-gradient-to-br from-blue-50 via-white to-teal-50 flex items-center"
-      >
-        <div class="max-w-7xl mx-auto px-6">
-          <div class="grid lg:grid-cols-2 gap-12 items-center">
-            <div class="space-y-8" style="opacity: 1; transform: translateY(0px); transition: 0.6s ease-out">
-              <div class="space-y-6" style="opacity: 1; transform: translateY(0px); transition: 0.6s ease-out">
-                <h1 class="text-4xl lg:text-6xl font-bold text-gray-800 leading-tight">
-                  Start Your Path to
-                  <span class="bg-gradient-to-r from-teal-deep to-blue-deep bg-clip-text text-transparent"
-                    >Lasting Change</span
-                  >
-                </h1>
-                <p class="text-xl text-gray-600 leading-relaxed lg:max-w-xl">
-                  Evidence-based psychological therapy online, specialising in Cognitive Behavioural Therapy (CBT),
-                  helping <span class="font-bold">individuals and couples</span> gain clarity and create lasting change.
-                </p>
-                <p class="text-lg text-gray-600 leading-relaxed lg:max-w-xl">
-                  <span class="font-bold text-gray-800">Common reasons clients seek therapy include:</span><br />
-                  <span class="text-base"
-                    >Anxiety &bull; Depression &bull; Burnout &bull; Relationship Difficulties &bull; Life
-                    Transitions</span
-                  >
-                </p>
-              </div>
-            </div>
-            <div
-              class="flex flex-col items-center justify-center space-y-6"
-              style="opacity: 1; transform: translateY(0px); transition: 0.6s ease-out"
-            >
-              <div
-                class="bg-gradient-to-br from-teal-soft/10 to-blue-gentle/10 rounded-2xl w-full lg:max-w-md"
-                style="padding: 2.5rem 2rem"
-              >
-                <div class="space-y-4">
-                  <a href="#contact" class="cta-button block px-8 py-3"> Book a Free Consultation </a>
-                  <p class="text-sm text-gray-600 text-center font-medium">Response within 24 hours</p>
-                  <p class="text-base text-gray-600 text-center italic">
-                    An opportunity to briefly discuss your situation and how therapy could support you.
-                  </p>
-                </div>
-              </div>
-              <div class="flex items-center space-x-8 text-sm text-gray-600">
-                <div class="flex items-center space-x-2">
-                  <i class="text-teal-deep" data-fa-i2svg=""
-                    ><svg
-                      class="svg-inline--fa fa-video"
-                      aria-hidden="true"
-                      focusable="false"
-                      data-prefix="fas"
-                      data-icon="video"
-                      role="img"
-                      xmlns="http://www.w3.org/2000/svg"
-                      viewBox="0 0 576 512"
-                      data-fa-i2svg=""
-                    >
-                      <path
-                        fill="currentColor"
-                        d="M0 128C0 92.7 28.7 64 64 64H320c35.3 0 64 28.7 64 64V384c0 35.3-28.7 64-64 64H64c-35.3 0-64-28.7-64-64V128zM559.1 99.8c10.4 5.6 16.9 16.4 16.9 28.2V384c0 11.8-6.5 22.6-16.9 28.2s-23 5-32.9-1.6l-96-64L416 337.1V320 192 174.9l14.2-9.5 96-64c9.8-6.5 22.4-7.2 32.9-1.6z"
-                      ></path></svg
-                  ></i>
-                  <span class="font-medium">Online Sessions</span>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section id="about" class="py-20 bg-white scroll-mt-32" style="scroll-margin-top: 7rem">
-        <div class="max-w-7xl mx-auto px-6">
-          <div class="grid lg:grid-cols-[minmax(0,1fr)_24rem] gap-16 items-center">
-            <div
-              class="space-y-8 lg:max-w-2xl"
-              style="opacity: 1; transform: translateY(0px); transition: 0.6s ease-out"
-            >
-              <div class="space-y-6" style="opacity: 1; transform: translateY(0px); transition: 0.6s ease-out">
-                <h2 class="text-4xl font-bold text-gray-800">
-                  Meet Dr Sonia Sangalli<br />
-                  <span class="text-2xl">CPsychol</span>
-                </h2>
-                <p class="text-lg text-gray-600 leading-relaxed">
-                  Dr Sonia Sangalli is a Chartered Counselling Psychologist trained and based in London, UK. She has
-                  over 20 years clinical experience and a 17-year professional affiliation to
-                  <a
-                    href="https://www.ucl.ac.uk/"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    class="text-teal-deep hover:text-blue-deep font-semibold transition-colors"
-                    >University College London (UCL)</a
-                  >. She has experience delivering workshops for corporate organisations on topics such as burnout,
-                  anxiety management, workplace isolation and psychological wellbeing.
-                </p>
-              </div>
-              <div class="space-y-4" style="opacity: 1; transform: translateY(0px); transition: 0.6s ease-out">
-                <div class="flex items-start space-x-4">
-                  <div
-                    class="w-8 h-8 rounded-full bg-gradient-to-r from-teal-deep to-blue-deep flex items-center justify-center flex-shrink-0 mt-1"
-                  >
-                    <i class="text-white text-sm" data-fa-i2svg=""
-                      ><svg
-                        class="svg-inline--fa fa-graduation-cap"
-                        aria-hidden="true"
-                        focusable="false"
-                        data-prefix="fas"
-                        data-icon="graduation-cap"
-                        role="img"
-                        xmlns="http://www.w3.org/2000/svg"
-                        viewBox="0 0 640 512"
-                        data-fa-i2svg=""
-                      >
-                        <path
-                          fill="currentColor"
-                          d="M320 32c-8.1 0-16.1 1.4-23.7 4.1L15.8 137.4C6.3 140.9 0 149.9 0 160s6.3 19.1 15.8 22.6l57.9 20.9C57.3 229.3 48 259.8 48 291.9v28.1c0 28.4-10.8 57.7-22.3 80.8c-6.5 13-13.9 25.8-22.5 37.6C0 442.7-.9 448.3 .9 453.4s6 8.9 11.2 10.2l64 16c4.2 1.1 8.7 .3 12.4-2s6.3-6.1 7.1-10.4c8.6-42.8 4.3-81.2-2.1-108.7C90.3 344.3 86 329.8 80 316.5V291.9c0-30.2 10.2-58.7 27.9-81.5c12.9-15.5 29.6-28 49.2-35.7l157-61.7c8.2-3.2 17.5 .8 20.7 9s-.8 17.5-9 20.7l-157 61.7c-12.4 4.9-23.3 12.4-32.2 21.6l159.6 57.6c7.6 2.7 15.6 4.1 23.7 4.1s16.1-1.4 23.7-4.1L624.2 182.6c9.5-3.4 15.8-12.5 15.8-22.6s-6.3-19.1-15.8-22.6L343.7 36.1C336.1 33.4 328.1 32 320 32zM128 408c0 35.3 86 72 192 72s192-36.7 192-72L496.7 262.6 354.5 314c-11.1 4-22.8 6-34.5 6s-23.5-2-34.5-6L143.3 262.6 128 408z"
-                        ></path></svg
-                    ></i>
-                  </div>
-                  <div>
-                    <h4 class="font-semibold text-gray-800">Professional Doctorate in Counselling Psychology</h4>
-                  </div>
-                </div>
-                <div class="flex items-start space-x-4">
-                  <div
-                    class="w-8 h-8 rounded-full bg-gradient-to-r from-teal-deep to-blue-deep flex items-center justify-center flex-shrink-0 mt-1"
-                  >
-                    <i class="text-white text-sm" data-fa-i2svg=""
-                      ><svg
-                        class="svg-inline--fa fa-award"
-                        aria-hidden="true"
-                        focusable="false"
-                        data-prefix="fas"
-                        data-icon="award"
-                        role="img"
-                        xmlns="http://www.w3.org/2000/svg"
-                        viewBox="0 0 384 512"
-                        data-fa-i2svg=""
-                      >
-                        <path
-                          fill="currentColor"
-                          d="M173.8 5.5c11-7.3 25.4-7.3 36.4 0L228 17.2c6 3.9 13 5.8 20.1 5.4l21.3-1.3c13.2-.8 25.6 6.4 31.5 18.2l9.6 19.1c3.2 6.4 8.4 11.5 14.7 14.7L344.5 83c11.8 5.9 19 18.3 18.2 31.5l-1.3 21.3c-.4 7.1 1.5 14.2 5.4 20.1l11.8 17.8c7.3 11 7.3 25.4 0 36.4L366.8 228c-3.9 6-5.8 13-5.4 20.1l1.3 21.3c.8 13.2-6.4 25.6-18.2 31.5l-19.1 9.6c-6.4 3.2-11.5 8.4-14.7 14.7L301 344.5c-5.9 11.8-18.3 19-31.5 18.2l-21.3-1.3c-7.1-.4-14.2 1.5-20.1 5.4l-17.8 11.8c-11 7.3-25.4 7.3-36.4 0L156 366.8c-6-3.9-13-5.8-20.1-5.4l-21.3 1.3c-13.2 .8-25.6-6.4-31.5-18.2l-9.6-19.1c-3.2-6.4-8.4-11.5-14.7-14.7L39.5 301c-11.8-5.9-19-18.3-18.2-31.5l1.3-21.3c.4-7.1-1.5-14.2-5.4-20.1L5.5 210.2c-7.3-11-7.3-25.4 0-36.4L17.2 156c3.9-6 5.8-13 5.4-20.1l-1.3-21.3c-.8-13.2 6.4-25.6 18.2-31.5l19.1-9.6C65 70.2 70.2 65 73.4 58.6L83 39.5c5.9-11.8 18.3-19 31.5-18.2l21.3 1.3c7.1 .4 14.2-1.5 20.1-5.4L173.8 5.5zM272 192a80 80 0 1 0 -160 0 80 80 0 1 0 160 0zM1.3 441.8L44.4 339.3c.2 .1 .3 .2 .4 .4l9.6 19.1c11.7 23.2 36 37.3 62 35.8l21.3-1.3c.2 0 .5 0 .7 .2l17.8 11.8c5.1 3.3 10.5 5.9 16.1 7.7l-37.6 89.3c-2.3 5.5-7.4 9.2-13.3 9.7s-11.6-2.2-14.8-7.2L74.4 455.5l-56.1 8.3c-5.7 .8-11.4-1.5-15-6s-4.3-10.7-2.1-16zm248 60.4L211.7 413c5.6-1.8 11-4.3 16.1-7.7l17.8-11.8c.2-.1 .4-.2 .7-.2l21.3 1.3c26 1.5 50.3-12.6 62-35.8l9.6-19.1c.1-.2 .2-.3 .4-.4l43.2 102.5c2.2 5.3 1.4 11.4-2.1 16s-9.3 6.9-15 6l-56.1-8.3-32.2 49.2c-3.2 5-8.9 7.7-14.8 7.2s-11-4.3-13.3-9.7z"
-                        ></path></svg
-                    ></i>
-                  </div>
-                  <div>
-                    <h4 class="font-semibold text-gray-800">
-                      <a
-                        href="https://www.bps.org.uk/"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        class="hover:text-teal-deep transition-colors"
-                      >
-                        British Psychological Society (BPS) Chartered
-                      </a>
-                    </h4>
-                  </div>
-                </div>
-                <div class="flex items-start space-x-4">
-                  <div
-                    class="w-8 h-8 rounded-full bg-gradient-to-r from-teal-deep to-blue-deep flex items-center justify-center flex-shrink-0 mt-1"
-                  >
-                    <i class="text-white text-sm" data-fa-i2svg=""
-                      ><svg
-                        class="svg-inline--fa fa-award"
-                        aria-hidden="true"
-                        focusable="false"
-                        data-prefix="fas"
-                        data-icon="award"
-                        role="img"
-                        xmlns="http://www.w3.org/2000/svg"
-                        viewBox="0 0 384 512"
-                        data-fa-i2svg=""
-                      >
-                        <path
-                          fill="currentColor"
-                          d="M173.8 5.5c11-7.3 25.4-7.3 36.4 0L228 17.2c6 3.9 13 5.8 20.1 5.4l21.3-1.3c13.2-.8 25.6 6.4 31.5 18.2l9.6 19.1c3.2 6.4 8.4 11.5 14.7 14.7L344.5 83c11.8 5.9 19 18.3 18.2 31.5l-1.3 21.3c-.4 7.1 1.5 14.2 5.4 20.1l11.8 17.8c7.3 11 7.3 25.4 0 36.4L366.8 228c-3.9 6-5.8 13-5.4 20.1l1.3 21.3c.8 13.2-6.4 25.6-18.2 31.5l-19.1 9.6c-6.4 3.2-11.5 8.4-14.7 14.7L301 344.5c-5.9 11.8-18.3 19-31.5 18.2l-21.3-1.3c-7.1-.4-14.2 1.5-20.1 5.4l-17.8 11.8c-11 7.3-25.4 7.3-36.4 0L156 366.8c-6-3.9-13-5.8-20.1-5.4l-21.3 1.3c-13.2 .8-25.6-6.4-31.5-18.2l-9.6-19.1c-3.2-6.4-8.4-11.5-14.7-14.7L39.5 301c-11.8-5.9-19-18.3-18.2-31.5l1.3-21.3c.4-7.1-1.5-14.2-5.4-20.1L5.5 210.2c-7.3-11-7.3-25.4 0-36.4L17.2 156c3.9-6 5.8-13 5.4-20.1l-1.3-21.3c-.8-13.2 6.4-25.6 18.2-31.5l19.1-9.6C65 70.2 70.2 65 73.4 58.6L83 39.5c5.9-11.8 18.3-19 31.5-18.2l21.3 1.3c7.1 .4 14.2-1.5 20.1-5.4L173.8 5.5zM272 192a80 80 0 1 0 -160 0 80 80 0 1 0 160 0zM1.3 441.8L44.4 339.3c.2 .1 .3 .2 .4 .4l9.6 19.1c11.7 23.2 36 37.3 62 35.8l21.3-1.3c.2 0 .5 0 .7 .2l17.8 11.8c5.1 3.3 10.5 5.9 16.1 7.7l-37.6 89.3c-2.3 5.5-7.4 9.2-13.3 9.7s-11.6-2.2-14.8-7.2L74.4 455.5l-56.1 8.3c-5.7 .8-11.4-1.5-15-6s-4.3-10.7-2.1-16zm248 60.4L211.7 413c5.6-1.8 11-4.3 16.1-7.7l17.8-11.8c.2-.1 .4-.2 .7-.2l21.3 1.3c26 1.5 50.3-12.6 62-35.8l9.6-19.1c.1-.2 .2-.3 .4-.4l43.2 102.5c2.2 5.3 1.4 11.4-2.1 16s-9.3 6.9-15 6l-56.1-8.3-32.2 49.2c-3.2 5-8.9 7.7-14.8 7.2s-11-4.3-13.3-9.7z"
-                        ></path></svg
-                    ></i>
-                  </div>
-                  <div>
-                    <h4 class="font-semibold text-gray-800">
-                      <a
-                        href="https://www.hcpc-uk.org/"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        class="hover:text-teal-deep transition-colors"
-                      >
-                        Health and Care Professions Council (HCPC) Registered
-                      </a>
-                    </h4>
-                  </div>
-                </div>
-                <div class="flex items-start space-x-4">
-                  <div
-                    class="w-8 h-8 rounded-full bg-gradient-to-r from-teal-deep to-blue-deep flex items-center justify-center flex-shrink-0 mt-1"
-                  >
-                    <i class="text-white text-sm" data-fa-i2svg=""
-                      ><svg
-                        class="svg-inline--fa fa-award"
-                        aria-hidden="true"
-                        focusable="false"
-                        data-prefix="fas"
-                        data-icon="award"
-                        role="img"
-                        xmlns="http://www.w3.org/2000/svg"
-                        viewBox="0 0 384 512"
-                        data-fa-i2svg=""
-                      >
-                        <path
-                          fill="currentColor"
-                          d="M173.8 5.5c11-7.3 25.4-7.3 36.4 0L228 17.2c6 3.9 13 5.8 20.1 5.4l21.3-1.3c13.2-.8 25.6 6.4 31.5 18.2l9.6 19.1c3.2 6.4 8.4 11.5 14.7 14.7L344.5 83c11.8 5.9 19 18.3 18.2 31.5l-1.3 21.3c-.4 7.1 1.5 14.2 5.4 20.1l11.8 17.8c7.3 11 7.3 25.4 0 36.4L366.8 228c-3.9 6-5.8 13-5.4 20.1l1.3 21.3c.8 13.2-6.4 25.6-18.2 31.5l-19.1 9.6c-6.4 3.2-11.5 8.4-14.7 14.7L301 344.5c-5.9 11.8-18.3 19-31.5 18.2l-21.3-1.3c-7.1-.4-14.2 1.5-20.1 5.4l-17.8 11.8c-11 7.3-25.4 7.3-36.4 0L156 366.8c-6-3.9-13-5.8-20.1-5.4l-21.3 1.3c-13.2 .8-25.6-6.4-31.5-18.2l-9.6-19.1c-3.2-6.4-8.4-11.5-14.7-14.7L39.5 301c-11.8-5.9-19-18.3-18.2-31.5l1.3-21.3c.4-7.1-1.5-14.2-5.4-20.1L5.5 210.2c-7.3-11-7.3-25.4 0-36.4L17.2 156c3.9-6 5.8-13 5.4-20.1l-1.3-21.3c-.8-13.2 6.4-25.6 18.2-31.5l19.1-9.6C65 70.2 70.2 65 73.4 58.6L83 39.5c5.9-11.8 18.3-19 31.5-18.2l21.3 1.3c7.1 .4 14.2-1.5 20.1-5.4L173.8 5.5zM272 192a80 80 0 1 0 -160 0 80 80 0 1 0 160 0zM1.3 441.8L44.4 339.3c.2 .1 .3 .2 .4 .4l9.6 19.1c11.7 23.2 36 37.3 62 35.8l21.3-1.3c.2 0 .5 0 .7 .2l17.8 11.8c5.1 3.3 10.5 5.9 16.1 7.7l-37.6 89.3c-2.3 5.5-7.4 9.2-13.3 9.7s-11.6-2.2-14.8-7.2L74.4 455.5l-56.1 8.3c-5.7 .8-11.4-1.5-15-6s-4.3-10.7-2.1-16zm248 60.4L211.7 413c5.6-1.8 11-4.3 16.1-7.7l17.8-11.8c.2-.1 .4-.2 .7-.2l21.3 1.3c26 1.5 50.3-12.6 62-35.8l9.6-19.1c.1-.2 .2-.3 .4-.4l43.2 102.5c2.2 5.3 1.4 11.4-2.1 16s-9.3 6.9-15 6l-56.1-8.3-32.2 49.2c-3.2 5-8.9 7.7-14.8 7.2s-11-4.3-13.3-9.7z"
-                        ></path></svg
-                    ></i>
-                  </div>
-                  <div>
-                    <h4 class="font-semibold text-gray-800">
-                      <a
-                        href="https://www.babcp.com/"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        class="hover:text-teal-deep transition-colors"
-                      >
-                        British Association for Behavioural and Cognitive Psychotherapies (BABCP) Accredited
-                      </a>
-                    </h4>
-                  </div>
-                </div>
-              </div>
-              <div
-                class="bg-gradient-to-r from-blue-50 to-teal-50 p-6 rounded-2xl"
-                style="opacity: 1; transform: translateY(0px); transition: 0.6s ease-out"
-              >
-                <p class="text-gray-700 italic leading-relaxed">
-                  "I combine evidence-based techniques with thoughtful exploration to help individuals and couples
-                  develop deeper understanding and move forward with greater clarity."
-                </p>
-              </div>
-            </div>
-            <div
-              class="space-y-6 w-full max-w-sm mx-auto"
-              style="opacity: 1; transform: translateY(0px); transition: 0.6s ease-out"
-            >
-              <div class="relative max-w-[18rem] sm:max-w-none mx-auto">
-                <div class="absolute inset-0 bg-gradient-to-br from-teal-soft/10 to-blue-gentle/10 rounded-3xl"></div>
-                <img
-                  src="Dr-Sonia-Sangalli.webp"
-                  alt="Dr. Sonia Sangalli - Chartered Counselling Psychologist in London"
-                  class="relative rounded-3xl shadow-xl w-full aspect-square object-cover object-top"
-                  width="1111"
-                  height="1416"
-                  fetchpriority="high"
-                />
-              </div>
-              <div class="bg-white rounded-2xl p-6 shadow-lg">
-                <div class="grid grid-cols-2 gap-4">
-                  <div class="text-center">
-                    <h4 class="font-semibold text-gray-800 text-base mb-2">Years of Experience</h4>
-                    <p class="text-3xl font-bold text-teal-deep">20+</p>
-                  </div>
-                  <div class="text-center">
-                    <h4 class="font-semibold text-gray-800 text-base mb-2">Specialisation</h4>
-                    <p class="text-3xl font-bold text-teal-deep">CBT</p>
-                  </div>
-                </div>
-                <div class="mt-6 pt-6 border-t border-gray-200">
-                  <img
-                    src="combined_logos.jpg"
-                    alt="Professional Accreditations - BPS Chartered, HCPC Registered Psychologist"
-                    class="w-full h-auto"
-                    width="1264"
-                    height="300"
-                    loading="lazy"
-                  />
-                </div>
-                <!-- Therapy Finder verified badge -->
-                <div class="mt-6 pt-6 border-t border-gray-200">
-                  <a
-                    href="https://therapyfinder.co.uk/therapists/dr-sonia-sangalli/?utm_source=tf_badge&amp;utm_medium=referral&amp;utm_campaign=badge"
-                    target="_blank"
-                    rel="noopener"
-                    title="Dr Sonia Sangalli is a verified therapist on Therapy Finder"
-                    class="block w-fit mx-auto rounded-full transition-opacity hover:opacity-85"
-                  >
-                    <img
-                      src="https://therapyfinder.co.uk/badge/zrzu6yvk/standard"
-                      alt="Verified therapist on Therapy Finder"
-                      width="192"
-                      height="42"
-                      loading="lazy"
-                      style="border: 0; max-width: 100%; height: auto"
-                    />
-                  </a>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section
-        id="services"
-        class="py-20 bg-gradient-to-br from-gray-50 to-blue-50 scroll-mt-32"
-        style="scroll-margin-top: 7rem"
-      >
-        <div class="max-w-7xl mx-auto px-6">
-          <div class="text-center mb-16">
-            <h2 class="text-4xl font-bold text-gray-800 mb-6">Comprehensive Psychological Services</h2>
-            <p class="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed text-balance">
-              Evidence-based therapeutic approaches tailored to your needs, helping you develop greater understanding
-              and practical skills for managing thoughts, emotions, and behaviours in a range of life situations.
+    <main id="main-content" tabindex="-1">
+      <section id="hero" class="hero">
+        <div class="wrap">
+          <div>
+            <h1 class="h1">Start Your Path to <span>Lasting Change</span></h1>
+            <p class="lede">
+              Evidence-based psychological therapy online, specialising in Cognitive Behavioural Therapy (CBT), helping
+              <strong>individuals and couples</strong> gain clarity and create lasting change.
             </p>
-          </div>
-          <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-            <div
-              class="bg-white rounded-3xl p-8 shadow-lg hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2 group"
-              style="opacity: 1; transform: translateY(0px); transition: 0.6s ease-out"
-            >
-              <div
-                class="w-16 h-16 rounded-2xl bg-gradient-to-r from-teal-deep to-blue-deep flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300"
-              >
-                <i class="text-white text-2xl" data-fa-i2svg=""
-                  ><svg
-                    class="svg-inline--fa fa-brain"
-                    aria-hidden="true"
-                    focusable="false"
-                    data-prefix="fas"
-                    data-icon="brain"
-                    role="img"
-                    xmlns="http://www.w3.org/2000/svg"
-                    viewBox="0 0 512 512"
-                    data-fa-i2svg=""
-                  >
-                    <path
-                      fill="currentColor"
-                      d="M184 0c30.9 0 56 25.1 56 56V456c0 30.9-25.1 56-56 56c-28.9 0-52.7-21.9-55.7-50.1c-5.2 1.4-10.7 2.1-16.3 2.1c-35.3 0-64-28.7-64-64c0-7.4 1.3-14.6 3.6-21.2C21.4 367.4 0 338.2 0 304c0-31.9 18.7-59.5 45.8-72.3C37.1 220.8 32 207 32 192c0-30.7 21.6-56.3 50.4-62.6C80.8 123.9 80 118 80 112c0-29.9 20.6-55.1 48.3-62.1C131.3 21.9 155.1 0 184 0zM328 0c28.9 0 52.6 21.9 55.7 49.9c27.8 7 48.3 32.1 48.3 62.1c0 6-.8 11.9-2.4 17.4c28.8 6.2 50.4 31.9 50.4 62.6c0 15-5.1 28.8-13.8 39.7C493.3 244.5 512 272.1 512 304c0 34.2-21.4 63.4-51.6 74.8c2.3 6.6 3.6 13.8 3.6 21.2c0 35.3-28.7 64-64 64c-5.6 0-11.1-.7-16.3-2.1c-3 28.2-26.8 50.1-55.7 50.1c-30.9 0-56-25.1-56-56V56c0-30.9 25.1-56 56-56z"
-                    ></path></svg
-                ></i>
-              </div>
-              <h3 class="text-xl font-bold text-gray-800 mb-4">Anxiety</h3>
-              <p class="text-gray-600 mb-6 leading-relaxed">
-                Learn practical strategies to manage anxiety using structured CBT techniques.
-              </p>
-              <ul class="space-y-2 text-sm text-gray-600">
-                <li class="flex items-center space-x-2">
-                  <i class="text-teal-deep" data-fa-i2svg=""
-                    ><svg
-                      class="svg-inline--fa fa-check"
-                      aria-hidden="true"
-                      focusable="false"
-                      data-prefix="fas"
-                      data-icon="check"
-                      role="img"
-                      xmlns="http://www.w3.org/2000/svg"
-                      viewBox="0 0 448 512"
-                      data-fa-i2svg=""
-                    >
-                      <path
-                        fill="currentColor"
-                        d="M438.6 105.4c12.5 12.5 12.5 32.8 0 45.3l-256 256c-12.5 12.5-32.8 12.5-45.3 0l-128-128c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0L160 338.7 393.4 105.4c12.5-12.5 32.8-12.5 45.3 0z"
-                      ></path></svg
-                  ></i>
-                  <span>Cognitive Restructuring</span>
-                </li>
-                <li class="flex items-center space-x-2">
-                  <i class="text-teal-deep" data-fa-i2svg=""
-                    ><svg
-                      class="svg-inline--fa fa-check"
-                      aria-hidden="true"
-                      focusable="false"
-                      data-prefix="fas"
-                      data-icon="check"
-                      role="img"
-                      xmlns="http://www.w3.org/2000/svg"
-                      viewBox="0 0 448 512"
-                      data-fa-i2svg=""
-                    >
-                      <path
-                        fill="currentColor"
-                        d="M438.6 105.4c12.5 12.5 12.5 32.8 0 45.3l-256 256c-12.5 12.5-32.8 12.5-45.3 0l-128-128c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0L160 338.7 393.4 105.4c12.5-12.5 32.8-12.5 45.3 0z"
-                      ></path></svg
-                  ></i>
-                  <span>Relaxation Techniques</span>
-                </li>
-                <li class="flex items-center space-x-2">
-                  <i class="text-teal-deep" data-fa-i2svg=""
-                    ><svg
-                      class="svg-inline--fa fa-check"
-                      aria-hidden="true"
-                      focusable="false"
-                      data-prefix="fas"
-                      data-icon="check"
-                      role="img"
-                      xmlns="http://www.w3.org/2000/svg"
-                      viewBox="0 0 448 512"
-                      data-fa-i2svg=""
-                    >
-                      <path
-                        fill="currentColor"
-                        d="M438.6 105.4c12.5 12.5 12.5 32.8 0 45.3l-256 256c-12.5 12.5-32.8 12.5-45.3 0l-128-128c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0L160 338.7 393.4 105.4c12.5-12.5 32.8-12.5 45.3 0z"
-                      ></path></svg
-                  ></i>
-                  <span>Behavioural Experiments</span>
-                </li>
-              </ul>
+            <div class="hero-go">
+              <a href="#contact" class="cta-button">Book a Free Consultation</a>
+              <p>Online sessions. Response within 24 hours.</p>
             </div>
-            <div
-              class="bg-white rounded-3xl p-8 shadow-lg hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2 group"
-              style="opacity: 1; transform: translateY(0px); transition: 0.6s ease-out"
-            >
-              <div
-                class="w-16 h-16 rounded-2xl bg-gradient-to-r from-blue-deep to-teal-deep flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300"
-              >
-                <i class="text-white text-2xl" data-fa-i2svg=""
-                  ><svg
-                    class="svg-inline--fa fa-cloud-rain"
-                    aria-hidden="true"
-                    focusable="false"
-                    data-prefix="fas"
-                    data-icon="cloud-rain"
-                    role="img"
-                    xmlns="http://www.w3.org/2000/svg"
-                    viewBox="0 0 512 512"
-                    data-fa-i2svg=""
-                  >
-                    <path
-                      fill="currentColor"
-                      d="M96 320c-53 0-96-43-96-96c0-42.5 27.6-78.6 65.9-91.2C64.7 126.1 64 119.1 64 112C64 50.1 114.1 0 176 0c43.1 0 80.5 24.3 99.2 60c14.7-17.1 36.5-28 60.8-28c44.2 0 80 35.8 80 80c0 5.5-.6 10.8-1.6 16c.5 0 1.1 0 1.6 0c53 0 96 43 96 96s-43 96-96 96H96zm-6.8 52c1.3-2.5 3.9-4 6.8-4s5.4 1.5 6.8 4l35.1 64.6c4.1 7.5 6.2 15.8 6.2 24.3v3c0 26.5-21.5 48-48 48s-48-21.5-48-48v-3c0-8.5 2.1-16.9 6.2-24.3L89.2 372zm160 0c1.3-2.5 3.9-4 6.8-4s5.4 1.5 6.8 4l35.1 64.6c4.1 7.5 6.2 15.8 6.2 24.3v3c0 26.5-21.5 48-48 48s-48-21.5-48-48v-3c0-8.5 2.1-16.9 6.2-24.3L249.2 372zm124.9 64.6L409.2 372c1.3-2.5 3.9-4 6.8-4s5.4 1.5 6.8 4l35.1 64.6c4.1 7.5 6.2 15.8 6.2 24.3v3c0 26.5-21.5 48-48 48s-48-21.5-48-48v-3c0-8.5 2.1-16.9 6.2-24.3z"
-                    ></path></svg
-                ></i>
-              </div>
-              <h3 class="text-xl font-bold text-gray-800 mb-4">Depression/Low-Mood</h3>
-              <p class="text-gray-600 mb-6 leading-relaxed">
-                Address negative thought patterns and develop healthier behavioural patterns to improve mood and
-                overcome depression.
-              </p>
-              <ul class="space-y-2 text-sm text-gray-600">
-                <li class="flex items-center space-x-2">
-                  <i class="text-blue-deep" data-fa-i2svg=""
-                    ><svg
-                      class="svg-inline--fa fa-check"
-                      aria-hidden="true"
-                      focusable="false"
-                      data-prefix="fas"
-                      data-icon="check"
-                      role="img"
-                      xmlns="http://www.w3.org/2000/svg"
-                      viewBox="0 0 448 512"
-                      data-fa-i2svg=""
-                    >
-                      <path
-                        fill="currentColor"
-                        d="M438.6 105.4c12.5 12.5 12.5 32.8 0 45.3l-256 256c-12.5 12.5-32.8 12.5-45.3 0l-128-128c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0L160 338.7 393.4 105.4c12.5-12.5 32.8-12.5 45.3 0z"
-                      ></path></svg
-                  ></i>
-                  <span>Behavioural Activation</span>
-                </li>
-                <li class="flex items-center space-x-2">
-                  <i class="text-blue-deep" data-fa-i2svg=""
-                    ><svg
-                      class="svg-inline--fa fa-check"
-                      aria-hidden="true"
-                      focusable="false"
-                      data-prefix="fas"
-                      data-icon="check"
-                      role="img"
-                      xmlns="http://www.w3.org/2000/svg"
-                      viewBox="0 0 448 512"
-                      data-fa-i2svg=""
-                    >
-                      <path
-                        fill="currentColor"
-                        d="M438.6 105.4c12.5 12.5 12.5 32.8 0 45.3l-256 256c-12.5 12.5-32.8 12.5-45.3 0l-128-128c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0L160 338.7 393.4 105.4c12.5-12.5 32.8-12.5 45.3 0z"
-                      ></path></svg
-                  ></i>
-                  <span>Values Clarification</span>
-                </li>
-                <li class="flex items-center space-x-2">
-                  <i class="text-blue-deep" data-fa-i2svg=""
-                    ><svg
-                      class="svg-inline--fa fa-check"
-                      aria-hidden="true"
-                      focusable="false"
-                      data-prefix="fas"
-                      data-icon="check"
-                      role="img"
-                      xmlns="http://www.w3.org/2000/svg"
-                      viewBox="0 0 448 512"
-                      data-fa-i2svg=""
-                    >
-                      <path
-                        fill="currentColor"
-                        d="M438.6 105.4c12.5 12.5 12.5 32.8 0 45.3l-256 256c-12.5 12.5-32.8 12.5-45.3 0l-128-128c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0L160 338.7 393.4 105.4c12.5-12.5 32.8-12.5 45.3 0z"
-                      ></path></svg
-                  ></i>
-                  <span>Challenging Unhelpful Thoughts</span>
-                </li>
-              </ul>
-            </div>
-            <div
-              class="bg-white rounded-3xl p-8 shadow-lg hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2 group"
-              style="opacity: 1; transform: translateY(0px); transition: 0.6s ease-out"
-            >
-              <div
-                class="w-16 h-16 rounded-2xl bg-gradient-to-r from-teal-deep to-blue-deep flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300"
-              >
-                <i class="text-white text-2xl" data-fa-i2svg=""
-                  ><svg
-                    class="svg-inline--fa fa-heart"
-                    aria-hidden="true"
-                    focusable="false"
-                    data-prefix="fas"
-                    data-icon="heart"
-                    role="img"
-                    xmlns="http://www.w3.org/2000/svg"
-                    viewBox="0 0 512 512"
-                    data-fa-i2svg=""
-                  >
-                    <path
-                      fill="currentColor"
-                      d="M47.6 300.4L228.3 469.1c7.5 7 17.4 10.9 27.7 10.9s20.2-3.9 27.7-10.9L464.4 300.4c30.4-28.3 47.6-68 47.6-109.5v-5.8c0-69.9-50.5-129.5-119.4-141C347 36.5 300.6 51.4 268 84L256 96 244 84c-32.6-32.6-79-47.5-124.6-39.9C50.5 55.6 0 115.2 0 185.1v5.8c0 41.5 17.2 81.2 47.6 109.5z"
-                    ></path></svg
-                ></i>
-              </div>
-              <h3 class="text-xl font-bold text-gray-800 mb-4">Relationship Issues</h3>
-              <p class="text-gray-600 mb-6 leading-relaxed">
-                Improve communication skills, resolve conflicts, recover from infidelity, and build healthier
-                relationship patterns.
-              </p>
-              <ul class="space-y-2 text-sm text-gray-600">
-                <li class="flex items-center space-x-2">
-                  <i class="text-teal-deep" data-fa-i2svg=""
-                    ><svg
-                      class="svg-inline--fa fa-check"
-                      aria-hidden="true"
-                      focusable="false"
-                      data-prefix="fas"
-                      data-icon="check"
-                      role="img"
-                      xmlns="http://www.w3.org/2000/svg"
-                      viewBox="0 0 448 512"
-                      data-fa-i2svg=""
-                    >
-                      <path
-                        fill="currentColor"
-                        d="M438.6 105.4c12.5 12.5 12.5 32.8 0 45.3l-256 256c-12.5 12.5-32.8 12.5-45.3 0l-128-128c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0L160 338.7 393.4 105.4c12.5-12.5 32.8-12.5 45.3 0z"
-                      ></path></svg
-                  ></i>
-                  <span>Communication Training</span>
-                </li>
-                <li class="flex items-center space-x-2">
-                  <i class="text-teal-deep" data-fa-i2svg=""
-                    ><svg
-                      class="svg-inline--fa fa-check"
-                      aria-hidden="true"
-                      focusable="false"
-                      data-prefix="fas"
-                      data-icon="check"
-                      role="img"
-                      xmlns="http://www.w3.org/2000/svg"
-                      viewBox="0 0 448 512"
-                      data-fa-i2svg=""
-                    >
-                      <path
-                        fill="currentColor"
-                        d="M438.6 105.4c12.5 12.5 12.5 32.8 0 45.3l-256 256c-12.5 12.5-32.8 12.5-45.3 0l-128-128c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0L160 338.7 393.4 105.4c12.5-12.5 32.8-12.5 45.3 0z"
-                      ></path></svg
-                  ></i>
-                  <span>Conflict Resolution</span>
-                </li>
-                <li class="flex items-center space-x-2">
-                  <i class="text-teal-deep" data-fa-i2svg=""
-                    ><svg
-                      class="svg-inline--fa fa-check"
-                      aria-hidden="true"
-                      focusable="false"
-                      data-prefix="fas"
-                      data-icon="check"
-                      role="img"
-                      xmlns="http://www.w3.org/2000/svg"
-                      viewBox="0 0 448 512"
-                      data-fa-i2svg=""
-                    >
-                      <path
-                        fill="currentColor"
-                        d="M438.6 105.4c12.5 12.5 12.5 32.8 0 45.3l-256 256c-12.5 12.5-32.8 12.5-45.3 0l-128-128c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0L160 338.7 393.4 105.4c12.5-12.5 32.8-12.5 45.3 0z"
-                      ></path></svg
-                  ></i>
-                  <span>Collaborative Problem-Solving</span>
-                </li>
-              </ul>
-              <a
-                href="couples-therapy.html"
-                class="inline-block mt-4 text-teal-deep hover:text-blue-deep font-medium transition-colors duration-300"
-              >
-                Learn more about couples therapy&nbsp;&rarr;
-              </a>
-            </div>
-            <div
-              class="bg-white rounded-3xl p-8 shadow-lg hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2 group"
-              style="opacity: 1; transform: translateY(0px); transition: 0.6s ease-out"
-            >
-              <div
-                class="w-16 h-16 rounded-2xl bg-gradient-to-r from-blue-deep to-teal-deep flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300"
-              >
-                <i class="text-white text-2xl" data-fa-i2svg=""
-                  ><svg
-                    class="svg-inline--fa fa-briefcase"
-                    aria-hidden="true"
-                    focusable="false"
-                    data-prefix="fas"
-                    data-icon="briefcase"
-                    role="img"
-                    xmlns="http://www.w3.org/2000/svg"
-                    viewBox="0 0 512 512"
-                    data-fa-i2svg=""
-                  >
-                    <path
-                      fill="currentColor"
-                      d="M184 48H328c4.4 0 8 3.6 8 8V96H176V56c0-4.4 3.6-8 8-8zm-56 8V96H64C28.7 96 0 124.7 0 160v96H192 320 512V160c0-35.3-28.7-64-64-64H384V56c0-30.9-25.1-56-56-56H184c-30.9 0-56 25.1-56 56zM512 288H320v32c0 17.7-14.3 32-32 32H224c-17.7 0-32-14.3-32-32V288H0V416c0 35.3 28.7 64 64 64H448c35.3 0 64-28.7 64-64V288z"
-                    ></path></svg
-                ></i>
-              </div>
-              <h3 class="text-xl font-bold text-gray-800 mb-4">Work-Life Balance</h3>
-              <p class="text-gray-600 mb-6 leading-relaxed">
-                Develop practical strategies to manage work stress, set boundaries, and create a healthier balance
-                between professional and personal life.
-              </p>
-              <ul class="space-y-2 text-sm text-gray-600">
-                <li class="flex items-center space-x-2">
-                  <i class="text-blue-deep" data-fa-i2svg=""
-                    ><svg
-                      class="svg-inline--fa fa-check"
-                      aria-hidden="true"
-                      focusable="false"
-                      data-prefix="fas"
-                      data-icon="check"
-                      role="img"
-                      xmlns="http://www.w3.org/2000/svg"
-                      viewBox="0 0 448 512"
-                      data-fa-i2svg=""
-                    >
-                      <path
-                        fill="currentColor"
-                        d="M438.6 105.4c12.5 12.5 12.5 32.8 0 45.3l-256 256c-12.5 12.5-32.8 12.5-45.3 0l-128-128c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0L160 338.7 393.4 105.4c12.5-12.5 32.8-12.5 45.3 0z"
-                      ></path></svg
-                  ></i>
-                  <span>Stress Management</span>
-                </li>
-                <li class="flex items-center space-x-2">
-                  <i class="text-blue-deep" data-fa-i2svg=""
-                    ><svg
-                      class="svg-inline--fa fa-check"
-                      aria-hidden="true"
-                      focusable="false"
-                      data-prefix="fas"
-                      data-icon="check"
-                      role="img"
-                      xmlns="http://www.w3.org/2000/svg"
-                      viewBox="0 0 448 512"
-                      data-fa-i2svg=""
-                    >
-                      <path
-                        fill="currentColor"
-                        d="M438.6 105.4c12.5 12.5 12.5 32.8 0 45.3l-256 256c-12.5 12.5-32.8 12.5-45.3 0l-128-128c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0L160 338.7 393.4 105.4c12.5-12.5 32.8-12.5 45.3 0z"
-                      ></path></svg
-                  ></i>
-                  <span>Time Management</span>
-                </li>
-                <li class="flex items-center space-x-2">
-                  <i class="text-blue-deep" data-fa-i2svg=""
-                    ><svg
-                      class="svg-inline--fa fa-check"
-                      aria-hidden="true"
-                      focusable="false"
-                      data-prefix="fas"
-                      data-icon="check"
-                      role="img"
-                      xmlns="http://www.w3.org/2000/svg"
-                      viewBox="0 0 448 512"
-                      data-fa-i2svg=""
-                    >
-                      <path
-                        fill="currentColor"
-                        d="M438.6 105.4c12.5 12.5 12.5 32.8 0 45.3l-256 256c-12.5 12.5-32.8 12.5-45.3 0l-128-128c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0L160 338.7 393.4 105.4c12.5-12.5 32.8-12.5 45.3 0z"
-                      ></path></svg
-                  ></i>
-                  <span>Boundary Setting</span>
-                </li>
-              </ul>
-              <a
-                href="professionals.html"
-                class="inline-block mt-4 text-teal-deep hover:text-blue-deep font-medium transition-colors duration-300"
-              >
-                Learn more&nbsp;&rarr;
-              </a>
-            </div>
-            <div
-              class="bg-white rounded-3xl p-8 shadow-lg hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2 group"
-              style="opacity: 1; transform: translateY(0px); transition: 0.6s ease-out"
-            >
-              <div
-                class="w-16 h-16 rounded-2xl bg-gradient-to-r from-teal-deep to-blue-deep flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300"
-              >
-                <i class="text-white text-2xl" data-fa-i2svg=""
-                  ><svg
-                    class="svg-inline--fa fa-mountain"
-                    aria-hidden="true"
-                    focusable="false"
-                    data-prefix="fas"
-                    data-icon="mountain"
-                    role="img"
-                    xmlns="http://www.w3.org/2000/svg"
-                    viewBox="0 0 512 512"
-                    data-fa-i2svg=""
-                  >
-                    <path
-                      fill="currentColor"
-                      d="M256 32c12.5 0 24.1 6.4 30.8 17L503.4 394.4c5.6 8.9 8.6 19.2 8.6 29.7c0 30.9-25 55.9-55.9 55.9H55.9C25 480 0 455 0 424.1c0-10.5 3-20.8 8.6-29.7L225.2 49c6.6-10.6 18.3-17 30.8-17zm65 192L256 120.4 176.9 246.5l18.3 24.4c6.4 8.5 19.2 8.5 25.6 0l25.6-34.1c6-8.1 15.5-12.8 25.6-12.8h49z"
-                    ></path></svg
-                ></i>
-              </div>
-              <h3 class="text-xl font-bold text-gray-800 mb-4">Emotional Regulation</h3>
-              <p class="text-gray-600 mb-6 leading-relaxed">
-                Develop skills to understand and work with your emotions in a healthy way
-              </p>
-              <ul class="space-y-2 text-sm text-gray-600">
-                <li class="flex items-center space-x-2">
-                  <i class="text-teal-deep" data-fa-i2svg=""
-                    ><svg
-                      class="svg-inline--fa fa-check"
-                      aria-hidden="true"
-                      focusable="false"
-                      data-prefix="fas"
-                      data-icon="check"
-                      role="img"
-                      xmlns="http://www.w3.org/2000/svg"
-                      viewBox="0 0 448 512"
-                      data-fa-i2svg=""
-                    >
-                      <path
-                        fill="currentColor"
-                        d="M438.6 105.4c12.5 12.5 12.5 32.8 0 45.3l-256 256c-12.5 12.5-32.8 12.5-45.3 0l-128-128c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0L160 338.7 393.4 105.4c12.5-12.5 32.8-12.5 45.3 0z"
-                      ></path></svg
-                  ></i>
-                  <span>Grounding Techniques</span>
-                </li>
-                <li class="flex items-center space-x-2">
-                  <i class="text-teal-deep" data-fa-i2svg=""
-                    ><svg
-                      class="svg-inline--fa fa-check"
-                      aria-hidden="true"
-                      focusable="false"
-                      data-prefix="fas"
-                      data-icon="check"
-                      role="img"
-                      xmlns="http://www.w3.org/2000/svg"
-                      viewBox="0 0 448 512"
-                      data-fa-i2svg=""
-                    >
-                      <path
-                        fill="currentColor"
-                        d="M438.6 105.4c12.5 12.5 12.5 32.8 0 45.3l-256 256c-12.5 12.5-32.8 12.5-45.3 0l-128-128c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0L160 338.7 393.4 105.4c12.5-12.5 32.8-12.5 45.3 0z"
-                      ></path></svg
-                  ></i>
-                  <span>Self-Soothing Strategies</span>
-                </li>
-                <li class="flex items-center space-x-2">
-                  <i class="text-teal-deep" data-fa-i2svg=""
-                    ><svg
-                      class="svg-inline--fa fa-check"
-                      aria-hidden="true"
-                      focusable="false"
-                      data-prefix="fas"
-                      data-icon="check"
-                      role="img"
-                      xmlns="http://www.w3.org/2000/svg"
-                      viewBox="0 0 448 512"
-                      data-fa-i2svg=""
-                    >
-                      <path
-                        fill="currentColor"
-                        d="M438.6 105.4c12.5 12.5 12.5 32.8 0 45.3l-256 256c-12.5 12.5-32.8 12.5-45.3 0l-128-128c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0L160 338.7 393.4 105.4c12.5-12.5 32.8-12.5 45.3 0z"
-                      ></path></svg
-                  ></i>
-                  <span>CBT Chairwork</span>
-                </li>
-              </ul>
-            </div>
-            <div
-              class="bg-white rounded-3xl p-8 shadow-lg hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2 group"
-              style="opacity: 1; transform: translateY(0px); transition: 0.6s ease-out"
-            >
-              <div
-                class="w-16 h-16 rounded-2xl bg-gradient-to-r from-blue-deep to-teal-deep flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300"
-              >
-                <i class="text-white text-2xl" data-fa-i2svg=""
-                  ><svg
-                    class="svg-inline--fa fa-seedling"
-                    aria-hidden="true"
-                    focusable="false"
-                    data-prefix="fas"
-                    data-icon="seedling"
-                    role="img"
-                    xmlns="http://www.w3.org/2000/svg"
-                    viewBox="0 0 512 512"
-                    data-fa-i2svg=""
-                  >
-                    <path
-                      fill="currentColor"
-                      d="M512 32c0 113.6-84.6 207.5-194.2 222c-7.1-53.4-30.6-101.6-65.3-139.3C290.8 46.3 364 0 448 0h32c17.7 0 32 14.3 32 32zM0 96C0 78.3 14.3 64 32 64H64c123.7 0 224 100.3 224 224v32V480c0 17.7-14.3 32-32 32s-32-14.3-32-32V320C100.3 320 0 219.7 0 96z"
-                    ></path></svg
-                ></i>
-              </div>
-              <h3 class="text-xl font-bold text-gray-800 mb-4">Personal Growth</h3>
-              <p class="text-gray-600 mb-6 leading-relaxed">
-                Build confidence, improve decision-making skills, and develop a stronger sense of self and direction.
-              </p>
-              <ul class="space-y-2 text-sm text-gray-600">
-                <li class="flex items-center space-x-2">
-                  <i class="text-blue-deep" data-fa-i2svg=""
-                    ><svg
-                      class="svg-inline--fa fa-check"
-                      aria-hidden="true"
-                      focusable="false"
-                      data-prefix="fas"
-                      data-icon="check"
-                      role="img"
-                      xmlns="http://www.w3.org/2000/svg"
-                      viewBox="0 0 448 512"
-                      data-fa-i2svg=""
-                    >
-                      <path
-                        fill="currentColor"
-                        d="M438.6 105.4c12.5 12.5 12.5 32.8 0 45.3l-256 256c-12.5 12.5-32.8 12.5-45.3 0l-128-128c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0L160 338.7 393.4 105.4c12.5-12.5 32.8-12.5 45.3 0z"
-                      ></path></svg
-                  ></i>
-                  <span>Identity Exploration</span>
-                </li>
-                <li class="flex items-center space-x-2">
-                  <i class="text-blue-deep" data-fa-i2svg=""
-                    ><svg
-                      class="svg-inline--fa fa-check"
-                      aria-hidden="true"
-                      focusable="false"
-                      data-prefix="fas"
-                      data-icon="check"
-                      role="img"
-                      xmlns="http://www.w3.org/2000/svg"
-                      viewBox="0 0 448 512"
-                      data-fa-i2svg=""
-                    >
-                      <path
-                        fill="currentColor"
-                        d="M438.6 105.4c12.5 12.5 12.5 32.8 0 45.3l-256 256c-12.5 12.5-32.8 12.5-45.3 0l-128-128c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0L160 338.7 393.4 105.4c12.5-12.5 32.8-12.5 45.3 0z"
-                      ></path></svg
-                  ></i>
-                  <span>Assertiveness Training</span>
-                </li>
-                <li class="flex items-center space-x-2">
-                  <i class="text-blue-deep" data-fa-i2svg=""
-                    ><svg
-                      class="svg-inline--fa fa-check"
-                      aria-hidden="true"
-                      focusable="false"
-                      data-prefix="fas"
-                      data-icon="check"
-                      role="img"
-                      xmlns="http://www.w3.org/2000/svg"
-                      viewBox="0 0 448 512"
-                      data-fa-i2svg=""
-                    >
-                      <path
-                        fill="currentColor"
-                        d="M438.6 105.4c12.5 12.5 12.5 32.8 0 45.3l-256 256c-12.5 12.5-32.8 12.5-45.3 0l-128-128c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0L160 338.7 393.4 105.4c12.5-12.5 32.8-12.5 45.3 0z"
-                      ></path></svg
-                  ></i>
-                  <span>Values-Based Goal Setting</span>
-                </li>
+            <p class="hero-note">An opportunity to briefly discuss your situation and how therapy could support you.</p>
+            <div class="hero-why">
+              <p><strong>Common reasons clients seek therapy include:</strong></p>
+              <ul>
+                <li>Anxiety</li>
+                <li>Depression</li>
+                <li>Burnout</li>
+                <li>Relationship Difficulties</li>
+                <li>Life Transitions</li>
               </ul>
             </div>
           </div>
+          <figure class="hero-photo person">
+            <img
+              src="Dr-Sonia-Sangalli.webp"
+              alt="Dr Sonia Sangalli, Chartered Counselling Psychologist in London"
+              width="1111"
+              height="1416"
+              fetchpriority="high"
+            />
+            <figcaption><strong>Dr Sonia Sangalli, CPsychol</strong>Chartered Counselling Psychologist</figcaption>
+          </figure>
         </div>
       </section>
 
-      <section id="approach" class="py-20 bg-white scroll-mt-32" style="scroll-margin-top: 7rem">
-        <div class="max-w-7xl mx-auto px-6">
-          <div class="text-center mb-16">
-            <h2 class="text-4xl font-bold text-gray-800 mb-6">My Therapeutic Approach</h2>
-            <p class="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed text-balance">
-              A collaborative, evidence-based approach that combines the proven effectiveness of CBT with personalised
-              care tailored to your unique situation.
-            </p>
-          </div>
-          <div class="grid lg:grid-cols-2 gap-16 items-center mb-16">
-            <div class="space-y-8" style="opacity: 1; transform: translateY(0px); transition: 0.6s ease-out">
-              <div class="space-y-6" style="opacity: 1; transform: translateY(0px); transition: 0.6s ease-out">
-                <h3 class="text-2xl font-bold text-gray-800">Cognitive Behavioural Therapy (CBT)</h3>
-                <p class="text-lg text-gray-600 leading-relaxed">
-                  CBT is a structured and practical form of therapy that focuses on understanding the connections
-                  between thoughts, emotions and behaviours. It is one of the most researched and effective
-                  psychological treatments and is
-                  <a
-                    href="https://www.nhs.uk/mental-health/talking-therapies-medicine-treatments/talking-therapies-and-counselling/cognitive-behavioural-therapy-cbt/"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    class="text-blue-deep hover:text-teal-deep font-semibold transition-colors"
-                    >recommended by the NHS</a
-                  >
-                  for treating anxiety, depression and related challenges.
-                </p>
-                <h3 class="text-2xl font-bold text-gray-800 mt-8">What Therapy Typically Involves</h3>
-              </div>
-              <div class="space-y-6" style="opacity: 1; transform: translateY(0px); transition: 0.6s ease-out">
-                <div class="flex items-start space-x-4">
-                  <div
-                    class="w-12 h-12 rounded-full bg-gradient-to-r from-teal-deep to-blue-deep flex items-center justify-center flex-shrink-0"
-                  >
-                    <span class="text-white font-bold">1</span>
-                  </div>
-                  <div>
-                    <h4 class="text-xl font-semibold text-gray-800 mb-2">Understanding Your Situation</h4>
-                    <p class="text-gray-600">
-                      We begin by exploring the challenges you're experiencing and identifying what you would like to
-                      change or improve. Where helpful, we develop clear goals for therapy while allowing space for new
-                      insights to emerge as the work progresses.
-                    </p>
-                  </div>
-                </div>
-                <div class="flex items-start space-x-4">
-                  <div
-                    class="w-12 h-12 rounded-full bg-gradient-to-r from-teal-deep to-blue-deep flex items-center justify-center flex-shrink-0"
-                  >
-                    <span class="text-white font-bold">2</span>
-                  </div>
-                  <div>
-                    <h4 class="text-xl font-semibold text-gray-800 mb-2">Developing Insight and Skills</h4>
-                    <p class="text-gray-600">
-                      We work together to explore and make sense of your experiences, helping you gain greater clarity
-                      about yourself while developing practical strategies for managing difficulties more effectively.
-                    </p>
-                  </div>
-                </div>
-                <div class="flex items-start space-x-4">
-                  <div
-                    class="w-12 h-12 rounded-full bg-gradient-to-r from-teal-deep to-blue-deep flex items-center justify-center flex-shrink-0"
-                  >
-                    <span class="text-white font-bold">3</span>
-                  </div>
-                  <div>
-                    <h4 class="text-xl font-semibold text-gray-800 mb-2">Practice &amp; Integration</h4>
-                    <p class="text-gray-600">
-                      New strategies are applied to real-life situations, allowing you to build confidence and integrate
-                      changes into daily life with ongoing support and adjustments where needed.
-                    </p>
-                  </div>
-                </div>
-                <div class="mt-8">
-                  <h3 class="text-2xl font-bold text-gray-800 mb-4">Working with Couples</h3>
-                  <p class="text-gray-600 leading-relaxed">
-                    Couples therapy can be helpful whether you want to repair the relationship, improve communication,
-                    or gain greater clarity about the future of the relationship.
-                  </p>
-                  <a
-                    href="couples-therapy.html"
-                    class="inline-block mt-4 text-xl text-teal-deep hover:text-blue-deep font-bold transition-colors duration-300"
-                  >
-                    Learn more about couples therapy&nbsp;&rarr;
-                  </a>
-                </div>
-              </div>
-            </div>
-            <div class="relative" style="opacity: 1; transform: translateY(0px); transition: 0.6s ease-out">
-              <svg
-                viewBox="20 20 480 430"
-                class="w-full h-auto rounded-3xl bg-gradient-to-br from-blue-50 to-teal-50 p-6 sm:p-10"
-                role="img"
-                aria-label="Diagram of the connections between thoughts, emotions and behaviours"
-              >
-                <defs>
-                  <marker
-                    id="cbtArrow"
-                    viewBox="0 0 10 10"
-                    refX="7"
-                    refY="5"
-                    markerWidth="5"
-                    markerHeight="5"
-                    orient="auto-start-reverse"
-                  >
-                    <path d="M0 0 10 5 0 10z" fill="#0F766E" />
-                  </marker>
-                </defs>
-                <g fill="none" stroke="#0F766E" stroke-width="3">
-                  <path
-                    d="M342.5 127.1A165 165 0 0 1 425 270"
-                    marker-start="url(#cbtArrow)"
-                    marker-end="url(#cbtArrow)"
-                  />
-                  <path
-                    d="M342.5 412.9A165 165 0 0 1 177.5 412.9"
-                    marker-start="url(#cbtArrow)"
-                    marker-end="url(#cbtArrow)"
-                  />
-                  <path
-                    d="M95 270A165 165 0 0 1 177.5 127.1"
-                    marker-start="url(#cbtArrow)"
-                    marker-end="url(#cbtArrow)"
-                  />
-                </g>
-                <path
-                  transform="translate(222 232) scale(0.1484)"
-                  fill="#0F766E"
-                  d="M184 0c30.9 0 56 25.1 56 56V456c0 30.9-25.1 56-56 56c-28.9 0-52.7-21.9-55.7-50.1c-5.2 1.4-10.7 2.1-16.3 2.1c-35.3 0-64-28.7-64-64c0-7.4 1.3-14.6 3.6-21.2C21.4 367.4 0 338.2 0 304c0-31.9 18.7-59.5 45.8-72.3C37.1 220.8 32 207 32 192c0-30.7 21.6-56.3 50.4-62.6C80.8 123.9 80 118 80 112c0-29.9 20.6-55.1 48.3-62.1C131.3 21.9 155.1 0 184 0zM328 0c28.9 0 52.6 21.9 55.7 49.9c27.8 7 48.3 32.1 48.3 62.1c0 6-.8 11.9-2.4 17.4c28.8 6.2 50.4 31.9 50.4 62.6c0 15-5.1 28.8-13.8 39.7C493.3 244.5 512 272.1 512 304c0 34.2-21.4 63.4-51.6 74.8c2.3 6.6 3.6 13.8 3.6 21.2c0 35.3-28.7 64-64 64c-5.6 0-11.1-.7-16.3-2.1c-3 28.2-26.8 50.1-55.7 50.1c-30.9 0-56-25.1-56-56V56c0-30.9 25.1-56 56-56z"
-                />
-                <circle cx="260" cy="105" r="72" fill="#fff" stroke="#0F766E" stroke-width="3" />
-                <text x="260" y="113" text-anchor="middle" fill="#1F2937" font-size="22" font-weight="600">
-                  Thoughts
-                </text>
-                <circle cx="403" cy="352" r="72" fill="#fff" stroke="#0070B8" stroke-width="3" />
-                <text x="403" y="360" text-anchor="middle" fill="#1F2937" font-size="22" font-weight="600">
-                  Emotions
-                </text>
-                <circle cx="117" cy="352" r="72" fill="#fff" stroke="#0070B8" stroke-width="3" />
-                <text x="117" y="360" text-anchor="middle" fill="#1F2937" font-size="22" font-weight="600">
-                  Behaviours
-                </text>
-              </svg>
-            </div>
-          </div>
-          <div class="grid md:grid-cols-3 gap-8">
-            <div
-              class="text-center p-8 rounded-2xl bg-gradient-to-br from-blue-50 to-teal-50"
-              style="opacity: 1; transform: translateY(0px); transition: 0.6s ease-out"
-            >
-              <div
-                class="w-16 h-16 rounded-full bg-gradient-to-r from-teal-deep to-blue-deep flex items-center justify-center mx-auto mb-4"
-              >
-                <i class="text-white text-2xl" data-fa-i2svg=""
-                  ><svg
-                    class="svg-inline--fa fa-handshake"
-                    aria-hidden="true"
-                    focusable="false"
-                    data-prefix="fas"
-                    data-icon="handshake"
-                    role="img"
-                    xmlns="http://www.w3.org/2000/svg"
-                    viewBox="0 0 640 512"
-                    data-fa-i2svg=""
-                  >
-                    <path
-                      fill="currentColor"
-                      d="M323.4 85.2l-96.8 78.4c-16.1 13-19.2 36.4-7 53.1c12.9 17.8 38 21.3 55.3 7.8l99.3-77.2c7-5.4 17-4.2 22.5 2.8s4.2 17-2.8 22.5l-20.9 16.2L512 316.8V128h-.7l-3.9-2.5L434.8 79c-15.3-9.8-33.2-15-51.4-15c-21.8 0-43 7.5-60 21.2zm22.8 124.4l-51.7 40.2C263 274.4 217.3 268 193.7 235.6c-22.2-30.5-16.6-73.1 12.7-96.8l83.2-67.3c-11.6-4.9-24.1-7.4-36.8-7.4C234 64 215.7 69.6 200 80l-72 48V352h28.2l91.4 83.4c19.6 17.9 49.9 16.5 67.8-3.1c5.5-6.1 9.2-13.2 11.1-20.6l17 15.6c19.5 17.9 49.9 16.6 67.8-2.9c4.5-4.9 7.8-10.6 9.9-16.5c19.4 13 45.8 10.3 62.1-7.5c17.9-19.5 16.6-49.9-2.9-67.8l-134.2-123zM16 128c-8.8 0-16 7.2-16 16V352c0 17.7 14.3 32 32 32H64c17.7 0 32-14.3 32-32V128H16zM48 320a16 16 0 1 1 0 32 16 16 0 1 1 0-32zM544 128V352c0 17.7 14.3 32 32 32h32c17.7 0 32-14.3 32-32V144c0-8.8-7.2-16-16-16H544zm32 208a16 16 0 1 1 32 0 16 16 0 1 1 -32 0z"
-                    ></path></svg
-                ></i>
-              </div>
-              <h4 class="text-xl font-semibold text-gray-800 mb-3">Collaborative Partnership</h4>
-              <p class="text-gray-600">
-                You're an active participant in your journey, working together to achieve your goals.
-              </p>
-            </div>
-            <div
-              class="text-center p-8 rounded-2xl bg-gradient-to-br from-teal-50 to-blue-50"
-              style="opacity: 1; transform: translateY(0px); transition: 0.6s ease-out"
-            >
-              <div
-                class="w-16 h-16 rounded-full bg-gradient-to-r from-blue-deep to-teal-deep flex items-center justify-center mx-auto mb-4"
-              >
-                <i class="text-white text-2xl" data-fa-i2svg=""
-                  ><svg
-                    class="svg-inline--fa fa-chart-line"
-                    aria-hidden="true"
-                    focusable="false"
-                    data-prefix="fas"
-                    data-icon="chart-line"
-                    role="img"
-                    xmlns="http://www.w3.org/2000/svg"
-                    viewBox="0 0 512 512"
-                    data-fa-i2svg=""
-                  >
-                    <path
-                      fill="currentColor"
-                      d="M64 64c0-17.7-14.3-32-32-32S0 46.3 0 64V400c0 44.2 35.8 80 80 80H480c17.7 0 32-14.3 32-32s-14.3-32-32-32H80c-8.8 0-16-7.2-16-16V64zm406.6 86.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L320 210.7l-57.4-57.4c-12.5-12.5-32.8-12.5-45.3 0l-112 112c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0L240 221.3l57.4 57.4c12.5 12.5 32.8 12.5 45.3 0l128-128z"
-                    ></path></svg
-                ></i>
-              </div>
-              <h4 class="text-xl font-semibold text-gray-800 mb-3">Evidence-Based Methods</h4>
-              <p class="text-gray-600">
-                All techniques are grounded in scientific research and proven to be effective.
-              </p>
-            </div>
-            <div
-              class="text-center p-8 rounded-2xl bg-gradient-to-br from-blue-50 to-teal-50"
-              style="opacity: 1; transform: translateY(0px); transition: 0.6s ease-out"
-            >
-              <div
-                class="w-16 h-16 rounded-full bg-gradient-to-r from-teal-deep to-blue-deep flex items-center justify-center mx-auto mb-4"
-              >
-                <i class="text-white text-2xl" data-fa-i2svg=""
-                  ><svg
-                    class="svg-inline--fa fa-user-check"
-                    aria-hidden="true"
-                    focusable="false"
-                    data-prefix="fas"
-                    data-icon="user-check"
-                    role="img"
-                    xmlns="http://www.w3.org/2000/svg"
-                    viewBox="0 0 640 512"
-                    data-fa-i2svg=""
-                  >
-                    <path
-                      fill="currentColor"
-                      d="M96 128a128 128 0 1 1 256 0A128 128 0 1 1 96 128zM0 482.3C0 383.8 79.8 304 178.3 304h91.4C368.2 304 448 383.8 448 482.3c0 16.4-13.3 29.7-29.7 29.7H29.7C13.3 512 0 498.7 0 482.3zM625 177L497 305c-9.4 9.4-24.6 9.4-33.9 0l-64-64c-9.4-9.4-9.4-24.6 0-33.9s24.6-9.4 33.9 0l47 47L591 143c9.4-9.4 24.6-9.4 33.9 0s9.4 24.6 0 33.9z"
-                    ></path></svg
-                ></i>
-              </div>
-              <h4 class="text-xl font-semibold text-gray-800 mb-3">Personalised Care</h4>
-              <p class="text-gray-600">Treatment plans are tailored to your needs, preferences, and circumstances.</p>
-            </div>
-          </div>
+      <section class="trust" aria-label="Professional registrations">
+        <div class="wrap">
+          <ul>
+            <li class="years"><b>20+ years</b> of clinical experience</li>
+            <li class="bps">
+              <a href="https://www.bps.org.uk/" target="_blank" rel="noopener noreferrer"
+                ><img
+                  src="bps-logo.webp"
+                  alt="The British Psychological Society, Chartered Psychologist"
+                  width="320"
+                  height="228"
+              /></a>
+            </li>
+            <li>
+              <a href="https://www.hcpc-uk.org/" target="_blank" rel="noopener noreferrer"
+                ><img src="hcpc.webp" alt="HCPC registered" width="222" height="228"
+              /></a>
+            </li>
+            <li>
+              <a href="https://www.babcp.com/" target="_blank" rel="noopener noreferrer"
+                ><img src="babcp.jpeg" alt="BABCP" width="206" height="137"
+              /></a>
+            </li>
+          </ul>
         </div>
       </section>
 
-      <section
-        id="testimonials"
-        class="py-20 bg-gradient-to-br from-gray-50 to-blue-50 scroll-mt-32"
-        style="scroll-margin-top: 7rem"
-      >
-        <div class="max-w-7xl mx-auto px-6">
-          <div class="text-center mb-16">
-            <h2 class="text-4xl font-bold text-gray-800 mb-6">What Clients Say</h2>
-            <p class="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed text-balance">
-              Real experiences of therapy and the changes it can bring.
-            </p>
-            <p class="text-base text-gray-600 max-w-3xl mx-auto leading-relaxed italic mt-2">
-              (Feedback shared with permission from former clients.)
-            </p>
+      <section id="services" class="sec tint">
+        <div class="wrap">
+          <div class="sec-head">
+            <h2 class="h2">How I can help</h2>
+            <p class="stand-out">Examples of things I can support you with</p>
           </div>
-          <div class="grid lg:grid-cols-3 gap-8">
-            <div
-              class="bg-white rounded-3xl p-8 shadow-lg hover:shadow-xl transition-all duration-300"
-              style="opacity: 1; transform: translateY(0px); transition: 0.6s ease-out"
-            >
-              <p class="text-gray-600 leading-relaxed mb-6">
-                "I'm different from the person I was before in how I approach hurdles... don't get me wrong I still have
-                them but it's like I've been reprogrammed to understand how to manage them. Thank you so much."
-              </p>
-              <div class="flex items-center space-x-4">
-                <span class="text-lg font-bold text-gray-800">- Lin</span>
-              </div>
-            </div>
-            <div
-              class="bg-white rounded-3xl p-8 shadow-lg hover:shadow-xl transition-all duration-300"
-              style="opacity: 1; transform: translateY(0px); transition: 0.6s ease-out"
-            >
-              <p class="text-gray-600 leading-relaxed mb-6">
-                "I began with very little sense of what an anxiety problem was... the effect of the sessions has been to
-                dramatically lower my levels of anxiety, improve the quality (and number) of my personal relationships,
-                improve my physical health through increased activity and massively enhance my confidence and enjoyment
-                of life in general."
-              </p>
-              <div class="flex items-center space-x-4">
-                <span class="text-lg font-bold text-gray-800">- Eric</span>
-              </div>
-            </div>
-            <div
-              class="bg-white rounded-3xl p-8 shadow-lg hover:shadow-xl transition-all duration-300"
-              style="opacity: 1; transform: translateY(0px); transition: 0.6s ease-out"
-            >
-              <p class="text-gray-600 leading-relaxed mb-6">
-                "I’m very grateful for everything…there’s a lot more about emotions that I feel more comfortable with."
-              </p>
-              <div class="flex items-center space-x-4">
-                <span class="text-lg font-bold text-gray-800">- Mrs. O</span>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section id="pricing" class="py-20 bg-white scroll-mt-32" style="scroll-margin-top: 7rem">
-        <div class="max-w-7xl mx-auto px-6">
-          <div class="text-center mb-16">
-            <h2 class="text-4xl font-bold text-gray-800 mb-6">Session Fees</h2>
-            <p class="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed text-balance">
-              Self-funded sessions and insurance-covered therapy.
-            </p>
-          </div>
-          <div class="grid lg:grid-cols-2 gap-12 items-start">
-            <div class="space-y-8" style="opacity: 1; transform: translateY(0px); transition: 0.6s ease-out">
-              <div
-                class="bg-white rounded-3xl p-8 shadow-lg hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2 group"
-                style="opacity: 1; transform: translateY(0px); transition: 0.6s ease-out"
-              >
-                <h3 class="text-2xl font-bold text-gray-800 mb-6">Self-Funded Fees</h3>
-                <div class="space-y-6">
-                  <div class="flex justify-between items-center py-4 border-b border-gray-200">
-                    <div>
-                      <h4 class="font-semibold text-gray-800">Individual Therapy</h4>
-                      <p class="text-sm text-gray-600">50 minutes per session</p>
-                    </div>
-                    <div class="text-right flex-shrink-0 pl-4">
-                      <div class="text-2xl font-bold text-teal-deep">£120</div>
-                      <div class="text-sm text-gray-600">per session</div>
-                    </div>
-                  </div>
-
-                  <div class="flex justify-between items-center pt-4">
-                    <div>
-                      <h4 class="font-semibold text-gray-800">Couples Therapy</h4>
-                      <p class="text-sm text-gray-600">50 minutes per session</p>
-                    </div>
-                    <div class="text-right flex-shrink-0 pl-4">
-                      <div class="text-2xl font-bold text-blue-deep">£165</div>
-                      <div class="text-sm text-gray-600">per session</div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-            <div class="space-y-8" style="opacity: 1; transform: translateY(0px); transition: 0.6s ease-out">
-              <div
-                class="bg-white border-2 border-teal-soft rounded-3xl p-8"
-                style="opacity: 1; transform: translateY(0px); transition: 0.6s ease-out"
-              >
-                <h3 class="text-2xl font-bold text-gray-800 mb-6">Individual Sessions Insurance Coverage</h3>
-                <div class="space-y-6">
-                  <div class="bg-gradient-to-r from-teal-50 to-blue-50 rounded-2xl p-6">
-                    <h4 class="font-semibold text-gray-800 mb-3 pb-2">Recognised by:</h4>
-                    <div class="grid grid-cols-2 gap-6 text-sm max-w-md mx-auto pt-2 pb-2">
-                      <div
-                        class="flex flex-col items-center justify-center space-y-2"
-                        style="opacity: 1; transform: translateY(0px); transition: 0.6s ease-out"
-                      >
-                        <a
-                          href="https://www.aviva.co.uk/health-insurance/"
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          class="hover:opacity-75 transition-opacity"
-                        >
-                          <img
-                            src="insurance-img.png"
-                            alt="Aviva Health Insurance"
-                            class="h-8 object-contain"
-                            width="50"
-                            height="36"
-                            loading="lazy"
-                          />
-                        </a>
-                        <span>Aviva</span>
-                      </div>
-                      <div
-                        class="flex flex-col items-center justify-center space-y-2"
-                        style="opacity: 1; transform: translateY(0px); transition: 0.6s ease-out"
-                      >
-                        <a
-                          href="https://www.axahealth.co.uk/"
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          class="hover:opacity-75 transition-opacity"
-                        >
-                          <img
-                            src="axa-logo.svg"
-                            alt="AXA Health Insurance"
-                            class="h-8 object-contain"
-                            width="80"
-                            height="32"
-                            loading="lazy"
-                          />
-                        </a>
-                        <span>AXA</span>
-                      </div>
-                      <div
-                        class="flex flex-col items-center justify-center space-y-2"
-                        style="opacity: 1; transform: translateY(0px); transition: 0.6s ease-out"
-                      >
-                        <a
-                          href="https://www.wpa.org.uk/"
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          class="hover:opacity-75 transition-opacity"
-                        >
-                          <img
-                            src="wpa-logo.svg"
-                            alt="WPA Health Insurance"
-                            class="h-8 object-contain"
-                            width="80"
-                            height="32"
-                            loading="lazy"
-                          />
-                        </a>
-                        <span>WPA</span>
-                      </div>
-                      <div
-                        class="flex flex-col items-center justify-center space-y-2"
-                        style="opacity: 1; transform: translateY(0px); transition: 0.6s ease-out"
-                      >
-                        <a
-                          href="https://www.allianzcare.com/en.html"
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          class="hover:opacity-75 transition-opacity"
-                        >
-                          <img
-                            src="allianz-logo.svg"
-                            alt="Allianz Health Insurance"
-                            class="h-8 object-contain"
-                            style="max-width: 80px"
-                            width="80"
-                            height="32"
-                            loading="lazy"
-                          />
-                        </a>
-                        <span>Allianz</span>
-                      </div>
-                      <div
-                        class="flex flex-col items-center justify-center space-y-2"
-                        style="opacity: 1; transform: translateY(0px); transition: 0.6s ease-out"
-                      >
-                        <a
-                          href="https://www.bupa.co.uk/health-insurance"
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          class="hover:opacity-75 transition-opacity"
-                        >
-                          <img
-                            src="Bupa_logo.svg"
-                            alt="Bupa Health Insurance"
-                            class="h-8 object-contain"
-                            style="max-width: 80px"
-                            width="80"
-                            height="32"
-                            loading="lazy"
-                          />
-                        </a>
-                        <span>Bupa</span>
-                      </div>
-                      <div
-                        class="flex flex-col items-center justify-center space-y-2"
-                        style="opacity: 1; transform: translateY(0px); transition: 0.6s ease-out"
-                      >
-                        <a
-                          href="https://www.healix.com/"
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          class="hover:opacity-75 transition-opacity"
-                        >
-                          <img
-                            src="healix.svg"
-                            alt="Healix Health Insurance"
-                            class="h-8 object-contain"
-                            style="max-width: 70px"
-                            width="70"
-                            height="32"
-                            loading="lazy"
-                          />
-                        </a>
-                        <span>Healix</span>
-                      </div>
-                    </div>
-                  </div>
-                  <div class="space-y-4">
-                    <div class="space-y-3 text-sm text-gray-600">
-                      <div class="flex items-start space-x-3">
-                        <i class="text-blue-deep mt-1" data-fa-i2svg=""
-                          ><svg
-                            class="svg-inline--fa fa-phone"
-                            aria-hidden="true"
-                            focusable="false"
-                            data-prefix="fas"
-                            data-icon="phone"
-                            role="img"
-                            xmlns="http://www.w3.org/2000/svg"
-                            viewBox="0 0 512 512"
-                            data-fa-i2svg=""
-                          >
-                            <path
-                              fill="currentColor"
-                              d="M164.9 24.6c-7.7-18.6-28-28.5-47.4-23.2l-88 24C12.1 30.2 0 46 0 64C0 311.4 200.6 512 448 512c18 0 33.8-12.1 38.6-29.5l24-88c5.3-19.4-4.6-39.7-23.2-47.4l-96-40c-16.3-6.8-35.2-2.1-46.3 11.6L304.7 368C234.3 334.7 177.3 277.7 144 207.3L193.3 167c13.7-11.2 18.4-30 11.6-46.3l-40-96z"
-                            ></path></svg
-                        ></i>
-                        <span>The arrangement with your insurer will be verified before your first session</span>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section
-        id="contact"
-        class="py-20 bg-gradient-to-br from-gray-50 to-blue-50 scroll-mt-32"
-        style="scroll-margin-top: 7rem"
-      >
-        <div class="max-w-7xl mx-auto px-6">
-          <div class="text-center mb-16">
-            <h2 class="text-4xl font-bold text-gray-800 mb-6">Book a Free Consultation</h2>
-            <p class="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed text-balance">
-              Book a free 15-minute consultation. I will respond within 24 hours to arrange a time.
-            </p>
-          </div>
-          <div class="grid lg:grid-cols-2 gap-16">
-            <div class="space-y-8" style="opacity: 1; transform: translateY(0px); transition: 0.6s ease-out">
-              <div
-                class="bg-white rounded-2xl p-8 border shadow-lg"
-                style="opacity: 1; transform: translateY(0px); transition: 0.6s ease-out"
-              >
-                <h3 class="text-2xl font-bold text-gray-800 mb-6">Service Information</h3>
-                <div class="space-y-6">
-                  <!-- <div class="flex items-start space-x-4">
-                                    <div class="w-12 h-12 rounded-full bg-gradient-to-r from-teal-deep to-blue-deep flex items-center justify-center flex-shrink-0">
-                                        <i class="text-white" data-fa-i2svg=""><svg class="svg-inline--fa fa-phone" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="phone" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" data-fa-i2svg=""><path fill="currentColor" d="M164.9 24.6c-7.7-18.6-28-28.5-47.4-23.2l-88 24C12.1 30.2 0 46 0 64C0 311.4 200.6 512 448 512c18 0 33.8-12.1 38.6-29.5l24-88c5.3-19.4-4.6-39.7-23.2-47.4l-96-40c-16.3-6.8-35.2-2.1-46.3 11.6L304.7 368C234.3 334.7 177.3 277.7 144 207.3L193.3 167c13.7-11.2 18.4-30 11.6-46.3l-40-96z"></path></svg></i>
-                                    </div>
-                                    <div>
-                                        <h4 class="font-semibold text-gray-800">Phone</h4>
-                                        <p class="text-gray-600">Contact via PsychFinder</p>
-                                        <p class="text-sm text-gray-500">Flexible scheduling available</p>
-                                    </div>
-                                </div> -->
-                  <div class="flex items-start space-x-4">
-                    <div
-                      class="w-12 h-12 rounded-full bg-gradient-to-r from-blue-deep to-teal-deep flex items-center justify-center flex-shrink-0"
-                    >
-                      <i class="text-white" data-fa-i2svg=""
-                        ><svg
-                          class="svg-inline--fa fa-envelope"
-                          aria-hidden="true"
-                          focusable="false"
-                          data-prefix="fas"
-                          data-icon="envelope"
-                          role="img"
-                          xmlns="http://www.w3.org/2000/svg"
-                          viewBox="0 0 512 512"
-                          data-fa-i2svg=""
-                        >
-                          <path
-                            fill="currentColor"
-                            d="M48 64C21.5 64 0 85.5 0 112c0 15.1 7.1 29.3 19.2 38.4L236.8 313.6c11.4 8.5 27 8.5 38.4 0L492.8 150.4c12.1-9.1 19.2-23.3 19.2-38.4c0-26.5-21.5-48-48-48H48zM0 176V384c0 35.3 28.7 64 64 64H448c35.3 0 64-28.7 64-64V176L294.4 339.2c-22.8 17.1-54 17.1-76.8 0L0 176z"
-                          ></path></svg
-                      ></i>
-                    </div>
-                    <div>
-                      <h4 class="font-semibold text-gray-800">Email</h4>
-                      <p>
-                        <a href="mailto:hello@prudentiaps.com" class="text-teal-deep hover:text-blue-deep font-medium"
-                          >hello@prudentiaps.com</a
-                        >
-                      </p>
-                      <p class="text-sm text-gray-500">Response within 24 hours</p>
-                    </div>
-                  </div>
-                  <div class="flex items-start space-x-4">
-                    <div
-                      class="w-12 h-12 rounded-full bg-gradient-to-r from-teal-deep to-blue-deep flex items-center justify-center flex-shrink-0"
-                    >
-                      <i class="text-white" data-fa-i2svg=""
-                        ><svg
-                          class="svg-inline--fa fa-location-dot"
-                          aria-hidden="true"
-                          focusable="false"
-                          data-prefix="fas"
-                          data-icon="location-dot"
-                          role="img"
-                          xmlns="http://www.w3.org/2000/svg"
-                          viewBox="0 0 384 512"
-                          data-fa-i2svg=""
-                        >
-                          <path
-                            fill="currentColor"
-                            d="M215.7 499.2C267 435 384 279.4 384 192C384 86 298 0 192 0S0 86 0 192c0 87.4 117 243 168.3 307.2c12.3 15.3 35.1 15.3 47.4 0zM192 128a64 64 0 1 1 0 128 64 64 0 1 1 0-128z"
-                          ></path></svg
-                      ></i>
-                    </div>
-                    <div>
-                      <h4 class="font-semibold text-gray-800">Office Location</h4>
-                      <p class="text-gray-600">Online</p>
-                    </div>
-                  </div>
-                </div>
-              </div>
-              <div
-                class="bg-white rounded-2xl p-8 shadow-lg border"
-                style="opacity: 1; transform: translateY(0px); transition: 0.6s ease-out"
-              >
-                <h3 class="text-2xl font-bold text-gray-800 mb-6">Session Availability</h3>
-                <ul class="text-gray-600 leading-relaxed space-y-2 list-disc pl-5">
-                  <li>Morning, afternoon, and evening appointments available</li>
-                  <li>Monday to Saturday</li>
-                  <li>Sunday sessions available by arrangement</li>
+          <ul class="chips topics">
+            <li>Anger management</li>
+            <li>Anxiety</li>
+            <li>Bereavement and grief</li>
+            <li>Confidence</li>
+            <li>Depression/low mood</li>
+            <li>Emotional abuse</li>
+            <li>Emotional regulation</li>
+            <li>Health anxiety</li>
+            <li>Infidelity and affairs</li>
+            <li>Loneliness</li>
+            <li>Low self-esteem</li>
+            <li>OCD</li>
+            <li>Panic attacks</li>
+            <li>Personal growth</li>
+            <li>Phobias</li>
+            <li>Self-harm</li>
+            <li>Sleep problems</li>
+            <li>Social anxiety</li>
+            <li>Suicidal thoughts</li>
+          </ul>
+          <div class="routes">
+            <article class="route">
+              <img src="couples-illustration.svg" alt="" width="1600" height="1000" loading="lazy" />
+              <div>
+                <h3 class="h3">Working with Couples</h3>
+                <p>Repair the relationship, improve communication, or gain greater clarity about the future.</p>
+                <ul class="chips">
+                  <li>Parenting</li>
+                  <li>Separation and divorce</li>
+                  <li>Infidelity</li>
+                  <li>Communication barriers</li>
                 </ul>
-                <p class="text-gray-600 leading-relaxed italic mt-6">
-                  Availability may vary depending on current bookings.
-                </p>
+                <a class="more" href="couples-therapy.html"
+                  >Learn more about couples
+                  <span class="whitespace-nowrap"
+                    >therapy
+                    <svg
+                      viewBox="0 0 20 20"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                    >
+                      <path d="M3 10h14M11.5 4.5 17 10l-5.5 5.5" /></svg></span
+                ></a>
+              </div>
+            </article>
+            <article class="route">
+              <img src="professionals-illustration.svg" alt="" width="1600" height="1000" loading="lazy" />
+              <div>
+                <h3 class="h3">Therapy for Professionals</h3>
+                <p>Support when work and responsibilities leave you feeling stuck, flat, or under pressure.</p>
+                <ul class="chips">
+                  <li>Career and work</li>
+                  <li>Burnout</li>
+                  <li>Work-related stress</li>
+                  <li>Perfectionism</li>
+                </ul>
+                <a class="more" href="professionals.html"
+                  >Learn more about therapy for
+                  <span class="whitespace-nowrap"
+                    >professionals
+                    <svg
+                      viewBox="0 0 20 20"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                    >
+                      <path d="M3 10h14M11.5 4.5 17 10l-5.5 5.5" /></svg></span
+                ></a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="sec">
+        <div class="wrap">
+          <div class="split">
+            <div class="prose-site">
+              <h2 class="h2">Meet Dr Sonia Sangalli <span class="post">CPsychol</span></h2>
+              <p class="lede">
+                Dr Sonia Sangalli is a Chartered Counselling Psychologist trained and based in London, UK. She has over
+                20 years clinical experience and a 17&#8209;year professional affiliation to
+                <a class="link" href="https://www.ucl.ac.uk/" target="_blank" rel="noopener noreferrer"
+                  >University College London (UCL)</a
+                >. She has experience delivering workshops for corporate organisations on topics such as burnout,
+                anxiety management, workplace isolation and psychological wellbeing.
+              </p>
+            </div>
+            <ul class="creds">
+              <li>Professional Doctorate in Counselling Psychology</li>
+              <li>
+                <a href="https://www.bps.org.uk/" target="_blank" rel="noopener noreferrer"
+                  >British Psychological Society (BPS) Chartered</a
+                >
+              </li>
+              <li>
+                <a href="https://www.hcpc-uk.org/" target="_blank" rel="noopener noreferrer"
+                  >Health and Care Professions Council (HCPC) Registered</a
+                >
+              </li>
+              <li>
+                <a href="https://www.babcp.com/" target="_blank" rel="noopener noreferrer"
+                  >British Association for Behavioural and Cognitive Psychotherapies (BABCP) Accredited</a
+                >
+              </li>
+            </ul>
+          </div>
+          <blockquote class="voice after">
+            “I combine evidence-based techniques with thoughtful exploration to help individuals and couples develop
+            deeper understanding and move forward with greater clarity.”
+          </blockquote>
+        </div>
+      </section>
+
+      <section id="approach" class="sec deep">
+        <div class="wrap">
+          <div class="approach-top">
+            <div>
+              <h2 class="h2">How I work</h2>
+              <p class="lede">A collaborative, evidence-based approach tailored to your unique situation.</p>
+              <h3 class="h3">Cognitive Behavioural Therapy (CBT)</h3>
+              <p class="max-w-xl">
+                CBT is a structured, practical therapy that looks at how thoughts, emotions and behaviours connect. It
+                is
+                <a
+                  class="link"
+                  href="https://www.nhs.uk/mental-health/talking-therapies-medicine-treatments/talking-therapies-and-counselling/cognitive-behavioural-therapy-cbt/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >recommended by the NHS</a
+                >
+                for anxiety, depression and related challenges.
+              </p>
+            </div>
+            <svg
+              viewBox="35 25 450 422"
+              class="cbt"
+              role="img"
+              aria-label="Diagram of the connections between thoughts, emotions and behaviours"
+            >
+              <defs>
+                <marker
+                  id="cbtArrow"
+                  viewBox="0 0 10 10"
+                  refX="7"
+                  refY="5"
+                  markerWidth="5"
+                  markerHeight="5"
+                  orient="auto-start-reverse"
+                >
+                  <path d="M0 0 10 5 0 10z" fill="#80c4f0" />
+                </marker>
+              </defs>
+              <g class="arrows" fill="none" stroke="#80c4f0" stroke-width="3">
+                <path
+                  pathLength="1"
+                  d="M342.5 127.1A165 165 0 0 1 425 270"
+                  marker-start="url(#cbtArrow)"
+                  marker-end="url(#cbtArrow)"
+                />
+                <path
+                  pathLength="1"
+                  d="M342.5 412.9A165 165 0 0 1 177.5 412.9"
+                  marker-start="url(#cbtArrow)"
+                  marker-end="url(#cbtArrow)"
+                />
+                <path
+                  pathLength="1"
+                  d="M95 270A165 165 0 0 1 177.5 127.1"
+                  marker-start="url(#cbtArrow)"
+                  marker-end="url(#cbtArrow)"
+                />
+              </g>
+              <g fill="#fff">
+                <circle cx="260" cy="105" r="74" />
+                <circle cx="403" cy="352" r="74" />
+                <circle cx="117" cy="352" r="74" />
+              </g>
+              <text x="260" y="113">Thoughts</text>
+              <text x="403" y="360">Emotions</text>
+              <text x="117" y="360">Behaviours</text>
+            </svg>
+          </div>
+          <div class="involves">
+            <h3 class="h3">Making sense of it together</h3>
+            <p>
+              We work together to understand how your thoughts, emotions, physical responses and behaviours are
+              connected, and how early experiences, core beliefs and rules for living may shape the way you see yourself
+              and the world. Together, we identify patterns, develop practical strategies and work towards meaningful,
+              lasting change.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section id="testimonials" class="sec">
+        <div class="wrap">
+          <div class="sec-head">
+            <h2 class="h2">Client experiences</h2>
+            <p class="stand-out">Personal reflections shared with permission from former clients.</p>
+          </div>
+          <div class="carousel" role="group" aria-roledescription="carousel" aria-label="Client experiences">
+            <div class="quotes">
+              <figure>
+                <blockquote>
+                  “I began with very little sense of what an anxiety problem was... the effect of the sessions has been
+                  to dramatically lower my levels of anxiety, improve the quality (and number) of my personal
+                  relationships, improve my physical health through increased activity and massively enhance my
+                  confidence and enjoyment of life in general.”
+                </blockquote>
+                <figcaption>Eric</figcaption>
+              </figure>
+              <figure>
+                <blockquote>
+                  “I'm different from the person I was before in how I approach hurdles... don't get me wrong I still
+                  have them but it's like I've been reprogrammed to understand how to manage them. Thank you so much.”
+                </blockquote>
+                <figcaption>Lin</figcaption>
+              </figure>
+              <figure>
+                <blockquote>
+                  “I’m very grateful for everything…there’s a lot more about emotions that I feel more comfortable
+                  with.”
+                </blockquote>
+                <figcaption>Mrs. O</figcaption>
+              </figure>
+              <figure>
+                <p class="lead-in">Especially meaningful and useful:</p>
+                <blockquote>
+                  “Identifying underlying beliefs and rules. Reflecting on how childhood experiences may have led to
+                  particular types of beliefs and reflecting on how I might be able to think about this now as an
+                  adult.”
+                </blockquote>
+                <figcaption>Miss C</figcaption>
+              </figure>
+              <figure>
+                <blockquote>
+                  “I’ve also found it helpful setting goals and working towards them each week, whilst using the
+                  homework in between to put some of the techniques into practice.”
+                </blockquote>
+                <figcaption>ZC</figcaption>
+              </figure>
+            </div>
+            <div class="quote-nav">
+              <button type="button" data-quote="prev" aria-label="Previous experience">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M15 5l-7 7 7 7" />
+                </svg></button
+              ><button type="button" data-quote="toggle" aria-label="Pause rotation">
+                <svg
+                  class="i-pause"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M9 6v12M15 6v12" /></svg
+                ><svg
+                  class="i-play"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M8 5.5v13l10.5-6.5z" />
+                </svg></button
+              ><button type="button" data-quote="next" aria-label="Next experience">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M9 5l7 7-7 7" />
+                </svg>
+              </button>
+              <p><span data-quote="now">1</span> of 5</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="pricing" class="sec tint">
+        <div class="wrap">
+          <div class="sec-head">
+            <h2 class="h2">Session Fees</h2>
+            <p class="lede">Self-funded sessions and insurance-covered therapy.</p>
+          </div>
+          <div class="panels">
+            <div class="panel">
+              <h3 class="h3">Self-Funded Fees</h3>
+              <div class="fee">
+                <div>
+                  <h4>First consultation</h4>
+                  <p>15 minutes</p>
+                </div>
+                <div class="text-right"><b>Free</b></div>
+              </div>
+              <div class="fee">
+                <div>
+                  <h4>Individual Therapy</h4>
+                  <p>50 minutes per session</p>
+                </div>
+                <div class="text-right">
+                  <b>£120</b>
+                  <p>per session</p>
+                </div>
+              </div>
+              <div class="fee">
+                <div>
+                  <h4>Couples Therapy</h4>
+                  <p>50 minutes per session</p>
+                </div>
+                <div class="text-right">
+                  <b>£165</b>
+                  <p>per session</p>
+                </div>
               </div>
             </div>
-            <div
-              class="bg-white rounded-2xl p-8 shadow-lg border"
-              style="opacity: 1; transform: translateY(0px); transition: 0.6s ease-out"
-            >
-              <h3 class="text-2xl font-bold text-gray-800 mb-6">I'd like to book a free 15-minute consultation</h3>
-              <div
-                role="note"
-                aria-labelledby="feeNoticeTitle"
-                class="mb-6 rounded-xl border border-teal-200 bg-teal-50 p-4 text-sm leading-relaxed text-gray-800"
-              >
-                <p id="feeNoticeTitle" class="mb-1 font-semibold">Before you book</p>
+            <div class="panel">
+              <h3 class="h3">Individual Sessions Insurance Coverage</h3>
+              <p class="mt-2">Recognised by:</p>
+              <ul class="insurers">
+                <li>
+                  <a href="https://www.aviva.co.uk/health-insurance/" target="_blank" rel="noopener noreferrer"
+                    ><img src="insurance-img.png" alt="" width="50" height="36" loading="lazy" />Aviva</a
+                  >
+                </li>
+                <li>
+                  <a href="https://www.axahealth.co.uk/" target="_blank" rel="noopener noreferrer"
+                    ><img src="axa-logo.webp" alt="" width="80" height="32" loading="lazy" />AXA</a
+                  >
+                </li>
+                <li>
+                  <a href="https://www.wpa.org.uk/" target="_blank" rel="noopener noreferrer"
+                    ><img src="wpa-logo.svg" alt="" width="80" height="32" loading="lazy" />WPA</a
+                  >
+                </li>
+                <li>
+                  <a href="https://www.allianzcare.com/en.html" target="_blank" rel="noopener noreferrer"
+                    ><img src="allianz-logo.svg" alt="" width="80" height="32" loading="lazy" />Allianz</a
+                  >
+                </li>
+                <li>
+                  <a href="https://www.bupa.co.uk/health-insurance" target="_blank" rel="noopener noreferrer"
+                    ><img src="Bupa_logo.svg" alt="" width="80" height="32" loading="lazy" />Bupa</a
+                  >
+                </li>
+                <li>
+                  <a href="https://www.healix.com/" target="_blank" rel="noopener noreferrer"
+                    ><img src="healix.svg" alt="" width="70" height="32" loading="lazy" />Healix</a
+                  >
+                </li>
+              </ul>
+              <p>The arrangement with your insurer will be verified before your first session.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="sec">
+        <div class="wrap">
+          <div class="book">
+            <div class="book-info deep">
+              <h2 class="h2">Book a Free Consultation</h2>
+              <p class="lede">
+                Book a free 15&#8209;minute consultation. I will respond within 24 hours to arrange a time.
+              </p>
+              <div class="who">
+                <img src="Dr-Sonia-Sangalli.webp" alt="" width="1111" height="1416" loading="lazy" />
+                <p><strong>Dr Sonia Sangalli, CPsychol</strong>Chartered Counselling Psychologist</p>
+              </div>
+              <dl class="facts">
+                <dt>Email</dt>
+                <dd><a class="link" href="mailto:hello@prudentiaps.com">hello@prudentiaps.com</a></dd>
+                <dt>Office location</dt>
+                <dd>Online</dd>
+                <dt>Session availability</dt>
+                <dd>Morning, afternoon, and evening appointments, Monday to Saturday.</dd>
+                <dd class="mt-2">Availability may vary depending on current bookings.</dd>
+              </dl>
+            </div>
+            <div>
+              <h3 class="h3">I'd like to book a free 15&#8209;minute consultation</h3>
+              <div role="note" aria-labelledby="feeNoticeTitle" class="notice">
+                <p id="feeNoticeTitle" class="font-semibold">Before you book</p>
                 <p>
-                  The 15-minute consultation is free. Ongoing sessions are
-                  <strong>£120</strong> (individual, 50 mins) or <strong>£165</strong> (couples).
-                  <a
-                    href="#pricing"
-                    class="rounded text-teal-700 underline underline-offset-2 hover:text-teal-900 focus:outline-none focus:ring-2 focus:ring-teal-500 focus:ring-offset-2"
-                    >See full fees and insurance coverage</a
-                  >.
+                  The 15-minute consultation is free. Ongoing sessions are <strong>£120</strong> (individual) or
+                  <strong>£165</strong> (couples).
+                  <a class="link" href="#pricing">See full fees and insurance coverage</a>.
                 </p>
               </div>
-              <form action="https://api.web3forms.com/submit" method="POST" id="form" class="space-y-6">
+              <form action="https://api.web3forms.com/submit" method="POST" id="form">
                 <input type="hidden" name="access_key" value="682b29d2-eb1e-48de-8377-60447b9f871b" />
                 <input type="hidden" name="subject" value="New Consultation Request from Prudentia Website" />
                 <input type="hidden" name="from_name" value="Prudentia Website" />
-                <div class="grid md:grid-cols-2 gap-4">
-                  <div style="opacity: 1; transform: translateY(0px); transition: 0.6s ease-out">
-                    <label for="firstName" class="block text-sm font-medium text-gray-700 mb-2">First Name</label>
-                    <input
-                      type="text"
-                      id="firstName"
-                      name="firstName"
-                      autocomplete="given-name"
-                      required
-                      class="w-full px-4 py-3 border border-gray-300 rounded-xl focus:ring-2 focus:ring-teal-deep focus:border-transparent transition-all duration-300"
-                    />
+                <div class="fields">
+                  <div>
+                    <label for="firstName">First Name</label
+                    ><input type="text" id="firstName" name="firstName" autocomplete="given-name" required />
                   </div>
-                  <div style="opacity: 1; transform: translateY(0px); transition: 0.6s ease-out">
-                    <label for="lastName" class="block text-sm font-medium text-gray-700 mb-2">Last Name</label>
-                    <input
-                      type="text"
-                      id="lastName"
-                      name="lastName"
-                      autocomplete="family-name"
-                      required
-                      class="w-full px-4 py-3 border border-gray-300 rounded-xl focus:ring-2 focus:ring-teal-deep focus:border-transparent transition-all duration-300"
-                    />
+                  <div>
+                    <label for="lastName">Last Name</label
+                    ><input type="text" id="lastName" name="lastName" autocomplete="family-name" required />
                   </div>
-                </div>
-                <div>
-                  <label for="email" class="block text-sm font-medium text-gray-700 mb-2">Email Address</label>
-                  <input
-                    type="email"
-                    id="email"
-                    name="email"
-                    autocomplete="email"
-                    required
-                    class="w-full px-4 py-3 border border-gray-300 rounded-xl focus:ring-2 focus:ring-teal-deep focus:border-transparent transition-all duration-300"
-                  />
-                </div>
-                <div>
-                  <label for="phone" class="block text-sm font-medium text-gray-700 mb-2"
-                    >Phone Number (optional)</label
-                  >
-                  <input
-                    type="tel"
-                    id="phone"
-                    name="phone"
-                    autocomplete="tel"
-                    class="w-full px-4 py-3 border border-gray-300 rounded-xl focus:ring-2 focus:ring-teal-deep focus:border-transparent transition-all duration-300"
-                  />
-                </div>
-                <div>
-                  <label for="message" class="block text-sm font-medium text-gray-700 mb-2"
-                    >Briefly describe what you'd like support with (optional)</label
-                  >
-                  <textarea
-                    rows="4"
-                    id="message"
-                    name="message"
-                    class="w-full px-4 py-3 border border-gray-300 rounded-xl focus:ring-2 focus:ring-teal-deep focus:border-transparent transition-all duration-300 placeholder:text-gray-500"
-                    placeholder="Brief description of your concerns or goals..."
-                  ></textarea>
-                </div>
-                <button type="submit" id="submitBtn" class="cta-button w-full py-4">
-                  <span id="btnText">Book a free consultation</span>
-                  <span id="btnLoading" class="hidden">
-                    <svg
-                      class="animate-spin inline-block h-5 w-5 text-white"
-                      xmlns="http://www.w3.org/2000/svg"
-                      fill="none"
-                      viewBox="0 0 24 24"
+                  <div>
+                    <label for="email">Email Address</label
+                    ><input type="email" id="email" name="email" autocomplete="email" required />
+                  </div>
+                  <div>
+                    <label for="phone">Phone Number (optional)</label
+                    ><input type="tel" id="phone" name="phone" autocomplete="tel" />
+                  </div>
+                  <div class="full">
+                    <label for="message">Briefly describe what you'd like support with (optional)</label
+                    ><textarea
+                      rows="4"
+                      id="message"
+                      name="message"
+                      placeholder="Brief description of your concerns or goals..."
+                    ></textarea>
+                  </div>
+                  <button type="submit" id="submitBtn" class="cta-button full">
+                    <span id="btnText">Book a free consultation</span
+                    ><span id="btnLoading" class="hidden"
+                      ><svg
+                        class="mr-2 inline-block h-5 w-5 animate-spin"
+                        fill="none"
+                        viewBox="0 0 24 24"
+                        aria-hidden="true"
+                      >
+                        <circle
+                          class="opacity-25"
+                          cx="12"
+                          cy="12"
+                          r="10"
+                          stroke="currentColor"
+                          stroke-width="4"
+                        ></circle>
+                        <path
+                          class="opacity-75"
+                          fill="currentColor"
+                          d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4z"
+                        ></path></svg
+                      >Sending...</span
                     >
-                      <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
-                      <path
-                        class="opacity-75"
-                        fill="currentColor"
-                        d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"
-                      ></path>
-                    </svg>
-                    Sending...
-                  </span>
-                </button>
+                  </button>
+                </div>
               </form>
               <div id="formMessage" class="mt-4 hidden">
                 <div
                   id="successMessage"
                   role="status"
-                  class="bg-green-50 border border-green-200 text-green-800 px-4 py-3 rounded-xl hidden"
+                  class="hidden rounded-xl border border-green-200 bg-green-50 px-4 py-3 text-green-800"
                 >
                   <strong>Success!</strong> Thank you for your request. We'll get back to you within 24 hours.
                 </div>
                 <div
                   id="errorMessage"
                   role="alert"
-                  class="bg-red-50 border border-red-200 text-red-800 px-4 py-3 rounded-xl hidden"
+                  class="hidden rounded-xl border border-red-200 bg-red-50 px-4 py-3 text-red-800"
                 >
                   <strong>Error!</strong> Something went wrong. Please try again or email us directly at
                   hello@prudentiaps.com.
@@ -2104,155 +981,85 @@
       </section>
     </main>
 
-    <footer id="footer" class="bg-gray-900 text-white py-16">
-      <div class="max-w-7xl mx-auto px-6">
-        <div class="grid lg:grid-cols-4 gap-8">
-          <div class="lg:col-span-2" style="opacity: 1; transform: translateY(0px); transition: 0.6s ease-out">
-            <div class="mb-6">
-              <img
-                src="prudentia-logo.svg?v=3"
-                alt="Prudentia Psychological Services"
-                class="h-20 w-auto rounded-xl bg-white p-3"
-                width="266"
-                height="78"
-                loading="lazy"
-              />
-            </div>
-            <p class="text-gray-300 leading-relaxed mb-6 max-w-md">
+    <footer id="footer" class="site-foot">
+      <div class="wrap">
+        <div class="foot-top">
+          <div>
+            <img
+              class="logo"
+              src="prudentia-logo-white.svg"
+              alt="Prudentia Psychological Services"
+              width="266"
+              height="78"
+              loading="lazy"
+            />
+            <p class="mt-5 max-w-md">
               Empowering individuals to overcome challenges and achieve mental wellness through evidence-based Cognitive
               Behavioural Therapy.
             </p>
-            <div class="flex space-x-4">
+            <div class="mt-6 flex flex-wrap items-center gap-3">
               <a
+                class="social"
                 href="https://www.linkedin.com/in/drsoniagreenidge/"
                 target="_blank"
                 rel="noopener noreferrer"
-                class="w-10 h-10 rounded-full bg-gray-800 hover:bg-teal-soft flex items-center justify-center transition-colors duration-300 cursor-pointer"
                 aria-label="LinkedIn Profile"
-              >
-                <i class="text-sm" data-fa-i2svg=""
-                  ><svg
-                    class="svg-inline--fa fa-linkedin"
-                    aria-hidden="true"
-                    focusable="false"
-                    data-prefix="fab"
-                    data-icon="linkedin"
-                    role="img"
-                    xmlns="http://www.w3.org/2000/svg"
-                    viewBox="0 0 448 512"
-                    data-fa-i2svg=""
-                  >
-                    <path
-                      fill="currentColor"
-                      d="M416 32H31.9C14.3 32 0 46.5 0 64.3v383.4C0 465.5 14.3 480 31.9 480H416c17.6 0 32-14.5 32-32.3V64.3c0-17.8-14.4-32.3-32-32.3zM135.4 416H69V202.2h66.5V416zm-33.2-243c-21.3 0-38.5-17.3-38.5-38.5S80.9 96 102.2 96c21.2 0 38.5 17.3 38.5 38.5 0 21.3-17.2 38.5-38.5 38.5zm282.1 243h-66.4V312c0-24.8-.5-56.7-34.5-56.7-34.6 0-39.9 27-39.9 54.9V416h-66.4V202.2h63.7v29.2h.9c8.9-16.8 30.6-34.5 62.9-34.5 67.2 0 79.7 44.3 79.7 101.9V416z"
-                    ></path></svg
-                ></i>
-              </a>
-              <a
+                ><svg viewBox="0 0 448 512" fill="currentColor" aria-hidden="true">
+                  <path
+                    d="M416 32H31.9C14.3 32 0 46.5 0 64.3v383.4C0 465.5 14.3 480 31.9 480H416c17.6 0 32-14.5 32-32.3V64.3c0-17.8-14.4-32.3-32-32.3zM135.4 416H69V202.2h66.5V416zm-33.2-243c-21.3 0-38.5-17.3-38.5-38.5S80.9 96 102.2 96c21.2 0 38.5 17.3 38.5 38.5 0 21.3-17.2 38.5-38.5 38.5zm282.1 243h-66.4V312c0-24.8-.5-56.7-34.5-56.7-34.6 0-39.9 27-39.9 54.9V416h-66.4V202.2h63.7v29.2h.9c8.9-16.8 30.6-34.5 62.9-34.5 67.2 0 79.7 44.3 79.7 101.9V416z"
+                  /></svg></a
+              ><a
+                class="social"
                 href="https://www.psychologytoday.com/gb/counselling/sonia-sangalli-london/1622439"
                 target="_blank"
                 rel="noopener noreferrer"
-                class="w-10 h-10 rounded-full bg-gray-800 hover:bg-teal-soft flex items-center justify-center transition-colors duration-300 cursor-pointer"
                 aria-label="Psychology Today Profile"
-              >
-                <i class="text-sm" data-fa-i2svg=""
-                  ><svg
-                    class="svg-inline--fa fa-user-doctor"
-                    aria-hidden="true"
-                    focusable="false"
-                    data-prefix="fas"
-                    data-icon="user-doctor"
-                    role="img"
-                    xmlns="http://www.w3.org/2000/svg"
-                    viewBox="0 0 448 512"
-                    data-fa-i2svg=""
-                  >
-                    <path
-                      fill="currentColor"
-                      d="M224 256A128 128 0 1 0 224 0a128 128 0 1 0 0 256zm-96 55.2C54 332.9 0 401.3 0 482.3C0 498.7 13.3 512 29.7 512H418.3c16.4 0 29.7-13.3 29.7-29.7c0-81-54-149.4-128-171.1V362c27.6 7.1 48 32.2 48 62v40c0 8.8-7.2 16-16 16H336c-8.8 0-16-7.2-16-16s7.2-16 16-16V424c0-17.7-14.3-32-32-32s-32 14.3-32 32v24c8.8 0 16 7.2 16 16s-7.2 16-16 16H256c-8.8 0-16-7.2-16-16V424c0-29.8 20.4-54.9 48-62V304.9c-6-.6-12.1-.9-18.3-.9H178.3c-6.2 0-12.3 .3-18.3 .9v65.4c23.1 6.9 40 28.3 40 53.7c0 30.9-25.1 56-56 56s-56-25.1-56-56c0-25.4 16.9-46.8 40-53.7V311.2zM144 448a24 24 0 1 0 0-48 24 24 0 1 0 0 48z"
-                    ></path></svg
-                ></i>
-              </a>
+                ><svg viewBox="0 0 448 512" fill="currentColor" aria-hidden="true">
+                  <path
+                    d="M224 256A128 128 0 1 0 224 0a128 128 0 1 0 0 256zm-96 55.2C54 332.9 0 401.3 0 482.3C0 498.7 13.3 512 29.7 512H418.3c16.4 0 29.7-13.3 29.7-29.7c0-81-54-149.4-128-171.1V362c27.6 7.1 48 32.2 48 62v40c0 8.8-7.2 16-16 16H336c-8.8 0-16-7.2-16-16s7.2-16 16-16V424c0-17.7-14.3-32-32-32s-32 14.3-32 32v24c8.8 0 16 7.2 16 16s-7.2 16-16 16H256c-8.8 0-16-7.2-16-16V424c0-29.8 20.4-54.9 48-62V304.9c-6-.6-12.1-.9-18.3-.9H178.3c-6.2 0-12.3 .3-18.3 .9v65.4c23.1 6.9 40 28.3 40 53.7c0 30.9-25.1 56-56 56s-56-25.1-56-56c0-25.4 16.9-46.8 40-53.7V311.2zM144 448a24 24 0 1 0 0-48 24 24 0 1 0 0 48z"
+                  /></svg></a
+              ><a
+                class="badge"
+                href="https://therapyfinder.co.uk/therapists/dr-sonia-sangalli/?utm_source=tf_badge&amp;utm_medium=referral&amp;utm_campaign=badge"
+                target="_blank"
+                rel="noopener"
+                title="Dr Sonia Sangalli is a verified therapist on Therapy Finder"
+                ><img
+                  src="https://therapyfinder.co.uk/badge/zrzu6yvk/standard"
+                  alt="Verified therapist on Therapy Finder"
+                  width="192"
+                  height="42"
+                  loading="lazy"
+              /></a>
             </div>
           </div>
-          <div></div>
-          <div class="lg:text-right" style="opacity: 1; transform: translateY(0px); transition: 0.6s ease-out">
-            <h4 class="text-lg font-semibold mb-6">Quick Links</h4>
-            <div class="space-y-1">
-              <a
-                href="#about"
-                class="block py-1.5 text-gray-300 hover:text-teal-soft transition-colors duration-300 cursor-pointer"
-                >About Dr. Sangalli</a
-              >
-              <a
-                href="#services"
-                class="block py-1.5 text-gray-300 hover:text-teal-soft transition-colors duration-300 cursor-pointer"
-                >What I Do</a
-              >
-              <a
-                href="professionals.html"
-                class="block py-1.5 text-gray-300 hover:text-teal-soft transition-colors duration-300 cursor-pointer"
-                >Professionals</a
-              >
-              <a
-                href="couples-therapy.html"
-                class="block py-1.5 text-gray-300 hover:text-teal-soft transition-colors duration-300 cursor-pointer"
-                >Couples</a
-              >
-              <a
-                href="#approach"
-                class="block py-1.5 text-gray-300 hover:text-teal-soft transition-colors duration-300 cursor-pointer"
-                >Treatment Approach</a
-              >
-              <a
-                href="#testimonials"
-                class="block py-1.5 text-gray-300 hover:text-teal-soft transition-colors duration-300 cursor-pointer"
-                >Testimonials</a
-              >
-              <a
-                href="#pricing"
-                class="block py-1.5 text-gray-300 hover:text-teal-soft transition-colors duration-300 cursor-pointer"
-                >Pricing &amp; Insurance</a
-              >
-              <a
-                href="#contact"
-                class="block py-1.5 text-gray-300 hover:text-teal-soft transition-colors duration-300 cursor-pointer"
-                >Contact</a
-              >
-            </div>
-          </div>
-          <!-- <div style="opacity: 1; transform: translateY(0px); transition: 0.6s ease-out;">
-                    <h4 class="text-lg font-semibold mb-6">Resources</h4>
-                    <div class="space-y-3">
-                        <span class="block text-gray-300 hover:text-blue-gentle transition-colors duration-300 cursor-pointer">Mental Health Blog</span>
-                        <span class="block text-gray-300 hover:text-blue-gentle transition-colors duration-300 cursor-pointer">Self-Help Tools</span>
-                        <span class="block text-gray-300 hover:text-blue-gentle transition-colors duration-300 cursor-pointer">Crisis Resources</span>
-                        <span class="block text-gray-300 hover:text-blue-gentle transition-colors duration-300 cursor-pointer">FAQ</span>
-                        <span class="block text-gray-300 hover:text-blue-gentle transition-colors duration-300 cursor-pointer">Privacy Policy</span>
-                    </div>
-                </div> -->
+          <nav aria-labelledby="quickLinks">
+            <h2 id="quickLinks" class="mb-3 text-lg font-semibold text-white">Quick Links</h2>
+            <ul class="foot-links">
+              <li><a href="#about">About Dr. Sangalli</a></li>
+              <li><a href="#services">How I can help</a></li>
+              <li><a href="professionals.html">Professionals</a></li>
+              <li><a href="couples-therapy.html">Couples</a></li>
+              <li><a href="#approach">How I work</a></li>
+              <li><a href="#testimonials">Testimonials</a></li>
+              <li><a href="#pricing">Pricing &amp; Insurance</a></li>
+              <li><a href="#contact">Contact</a></li>
+            </ul>
+          </nav>
         </div>
-        <div class="border-t border-gray-800 mt-12 pt-8">
-          <div class="flex flex-col md:flex-row justify-between md:items-center">
-            <p class="text-gray-400 text-sm">&copy; 2026 Prudentia Psychological Services. All rights reserved.</p>
-            <div class="flex space-x-6 mt-2 md:mt-0">
-              <a
-                href="privacy-policy.html"
-                class="inline-block py-2 text-gray-400 hover:text-white text-sm transition-colors duration-300"
-                >Privacy Policy</a
-              >
-            </div>
-          </div>
+        <div class="foot-end">
+          <p>&copy; 2027 Prudentia Psychological Services. All rights reserved.</p>
+          <a href="privacy-policy.html">Privacy Policy</a>
         </div>
       </div>
     </footer>
 
     <!-- Cookie Consent Banner -->
-    <div id="cookieConsent" class="fixed bottom-0 left-0 right-0 bg-gray-900 text-white p-4 z-50 hidden">
+    <div id="cookieConsent" class="fixed bottom-0 left-0 right-0 bg-ink text-white p-4 z-50 hidden">
       <div class="max-w-7xl mx-auto md:px-6 flex flex-col md:flex-row md:items-center justify-between gap-3">
-        <p class="text-sm text-gray-300">
+        <p class="text-sm text-[#d6e4f2]">
           We use cookies for advertising measurement. See our
-          <a href="privacy-policy.html" class="text-teal-soft hover:text-blue-gentle underline">Privacy Policy</a>
+          <a href="privacy-policy.html" class="text-[#80c4f0] hover:text-white underline">Privacy Policy</a>
           for details.
         </p>
         <div class="grid grid-cols-2 gap-3 flex-shrink-0">
@@ -2264,7 +1071,7 @@
           </button>
           <button
             id="cookieAccept"
-            class="min-h-[44px] px-5 text-sm font-medium bg-teal-soft text-gray-900 rounded-lg hover:bg-teal-300 transition-colors"
+            class="min-h-[44px] px-5 text-sm font-medium bg-[#80c4f0] text-gray-900 rounded-lg hover:bg-[#a9d5f3] transition-colors"
           >
             Accept
           </button>
@@ -2293,7 +1100,7 @@
       })();
     </script>
 
-    <script src="form.js?v=2"></script>
+    <script src="form.js?v=3"></script>
     <script>
       // Fix anchor scroll offset for fixed navbar
       function scrollToHash() {

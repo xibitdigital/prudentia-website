@@ -8,11 +8,11 @@
     <!-- SEO Meta Tags -->
     <meta
       name="description"
-      content="Therapy for men over 40 with Dr. Sonia Sangalli, Chartered Psychologist. Practical, focused support for stress, burnout, low mood, and feeling stuck. Free consultation available."
+      content="Therapy for professionals with Dr. Sonia Sangalli, Chartered Psychologist. Practical, focused support for stress, burnout, low mood, and feeling stuck. Free consultation available."
     />
     <meta
       name="keywords"
-      content="therapy for men, male psychologist London, men's mental health, CBT for men, burnout therapy, midlife therapy, psychologist for men over 40, men's counselling London"
+      content="therapy for professionals, work stress therapy, burnout therapy, CBT for stress, psychologist for professionals, online therapy UK, psychologist London"
     />
     <meta name="author" content="Dr. Sonia Sangalli" />
     <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
@@ -28,10 +28,10 @@
     <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://prudentiaps.com/professionals.html" />
-    <meta property="og:title" content="Therapy for Men | Dr. Sonia Sangalli | Chartered Psychologist" />
+    <meta property="og:title" content="Therapy for Professionals | Dr. Sonia Sangalli | Chartered Psychologist" />
     <meta
       property="og:description"
-      content="Practical, focused therapy for men dealing with stress, burnout, low mood, or feeling stuck. Free consultation with Dr. Sonia Sangalli."
+      content="Practical, focused therapy for professionals dealing with stress, burnout, low mood, or feeling stuck. Free consultation with Dr. Sonia Sangalli."
     />
     <meta property="og:image" content="https://prudentiaps.com/og-image.png" />
     <meta property="og:locale" content="en_GB" />
@@ -39,10 +39,10 @@
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Therapy for Men | Dr. Sonia Sangalli | Chartered Psychologist" />
+    <meta name="twitter:title" content="Therapy for Professionals | Dr. Sonia Sangalli | Chartered Psychologist" />
     <meta
       name="twitter:description"
-      content="Practical, focused therapy for men dealing with stress, burnout, low mood, or feeling stuck. Free consultation."
+      content="Practical, focused therapy for professionals dealing with stress, burnout, low mood, or feeling stuck. Free consultation."
     />
     <meta name="twitter:image" content="https://prudentiaps.com/og-image.png" />
 
@@ -56,41 +56,29 @@
       gtag("js", new Date());
       gtag("config", "AW-17850232654");
     </script>
-
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link rel="stylesheet" href="fa.css" />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;display=swap"
-      rel="stylesheet"
-    />
-    <script>
-      window.FontAwesomeConfig = { autoReplaceSvg: "nest" };
-    </script>
-    <script
-      src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/js/all.min.js"
-      crossorigin="anonymous"
-      referrerpolicy="no-referrer"
-      defer
-    ></script>
-    <link rel="stylesheet" href="tailwind.css?v=2" />
-    <link rel="stylesheet" href="custom.css?v=2" />
+    <link rel="preload" href="fonts/inter.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="tailwind.css?v=3" />
 
     <!-- JSON-LD Structured Data -->
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
         "@type": "ProfessionalService",
-        "name": "Prudentia Psychological Services — Therapy for Men",
+        "name": "Prudentia Psychological Services — Therapy for Professionals",
         "url": "https://prudentiaps.com/professionals.html",
-        "description": "Practical, focused therapy for men dealing with stress, burnout, low mood, relationship difficulties, and feeling stuck. Evidence-based CBT with Dr. Sonia Sangalli.",
+        "description": "Practical, focused therapy for professionals dealing with stress, burnout, low mood, relationship difficulties, and feeling stuck. Evidence-based CBT with Dr. Sonia Sangalli.",
         "provider": {
           "@type": "Person",
           "@id": "https://prudentiaps.com/#drSangalli",
           "name": "Dr. Sonia Sangalli",
           "jobTitle": "Chartered Counselling Psychologist"
         },
-        "serviceType": ["Cognitive Behavioural Therapy", "Men's Mental Health", "Stress Management", "Burnout Therapy"],
+        "serviceType": [
+          "Cognitive Behavioural Therapy",
+          "Therapy for Professionals",
+          "Stress Management",
+          "Burnout Therapy"
+        ],
         "areaServed": [
           { "@type": "City", "name": "London" },
           { "@type": "Country", "name": "United Kingdom" },
@@ -103,249 +91,297 @@
       }
     </script>
   </head>
-  <body class="font-inter bg-warm-white">
-    <!-- Header -->
-    <header id="header" class="fixed top-0 left-0 right-0 z-50 bg-white/95 backdrop-blur-sm border-b border-gray-100">
-      <div class="max-w-7xl mx-auto px-6 py-4">
-        <div class="flex items-center justify-between">
-          <a href="/">
-            <img
-              src="prudentia-logo.svg?v=3"
-              alt="Prudentia Psychological Services - CBT Therapy London"
-              class="h-12 lg:h-16 w-auto"
-              width="266"
-              height="78"
-            />
-          </a>
-        </div>
+  <body class="page">
+    <a href="#main-content" class="skip-link">Skip to content</a>
+    <header id="header" class="site-head">
+      <div class="wrap">
+        <a href="/"
+          ><img
+            src="prudentia-logo.svg?v=3"
+            alt="Prudentia Psychological Services - CBT Therapy London"
+            width="266"
+            height="78"
+        /></a>
+        <div class="head-end"><a href="#contact" class="cta-button small">Free Consultation</a></div>
       </div>
     </header>
 
-    <main>
-      <!-- Hero + Pain Points (Compact Grid) -->
-      <section class="hero-section hero-tall pt-28 pb-16 bg-gradient-to-br from-blue-50 via-white to-teal-50">
-        <div class="max-w-7xl mx-auto px-6">
-          <div class="grid lg:grid-cols-[minmax(0,1fr)_24rem] gap-x-16 gap-y-12 items-center">
-            <div class="space-y-8">
-              <div class="space-y-6">
-                <h1
-                  class="text-[2rem] sm:text-4xl lg:text-5xl font-bold text-gray-800 leading-tight sm:leading-tight lg:leading-tight"
-                >
-                  Therapy for Professionals
-                  <span class="block w-fit bg-gradient-to-r from-teal-deep to-blue-deep bg-clip-text text-transparent"
-                    >across the&nbsp;UK</span
-                  >
-                </h1>
-                <p class="text-lg text-gray-600 leading-relaxed lg:max-w-xl">
-                  You're managing work, responsibilities, and expectations—but internally you may feel stuck, flat, or
-                  under pressure. Therapy offers a space to step back, gain clarity, and find a way forward.
-                </p>
-                <div class="text-lg text-gray-600 leading-relaxed lg:max-w-xl">
-                  <p class="font-bold text-gray-800 mb-3">You might recognise some of this:</p>
-                  <ul class="space-y-2">
-                    <li class="flex items-start space-x-3">
-                      <i class="fas fa-check text-teal-deep mt-1 flex-shrink-0"></i>
-                      <span>Feeling constantly under pressure or mentally exhausted</span>
-                    </li>
-                    <li class="flex items-start space-x-3">
-                      <i class="fas fa-check text-teal-deep mt-1 flex-shrink-0"></i>
-                      <span>Struggling to switch off from work</span>
-                    </li>
-                    <li class="flex items-start space-x-3">
-                      <i class="fas fa-check text-teal-deep mt-1 flex-shrink-0"></i>
-                      <span>Relationship difficulties or emotional distance</span>
-                    </li>
-                    <li class="flex items-start space-x-3">
-                      <i class="fas fa-check text-teal-deep mt-1 flex-shrink-0"></i>
-                      <span>A sense of dissatisfaction despite outward success</span>
-                    </li>
-                    <li class="flex items-start space-x-3">
-                      <i class="fas fa-check text-teal-deep mt-1 flex-shrink-0"></i>
-                      <span>Irritability, low mood, or feeling "flat"</span>
-                    </li>
-                    <li class="flex items-start space-x-3">
-                      <i class="fas fa-check text-teal-deep mt-1 flex-shrink-0"></i>
-                      <span>Questioning where things are going or what comes next</span>
-                    </li>
-                  </ul>
-                </div>
-              </div>
+    <main id="main-content" tabindex="-1">
+      <section class="hero sub">
+        <div class="wrap">
+          <div>
+            <h1 class="h1">Therapy for Professionals <span class="block">across the&nbsp;UK</span></h1>
+            <p class="lede">
+              You're managing work, responsibilities, and expectations—but internally you may feel stuck, flat, or under
+              pressure. Therapy offers a space to step back, gain clarity, and find a way forward.
+            </p>
+            <div class="hero-go">
+              <a href="#contact" class="cta-button">Book a Free Consultation</a>
+              <p>Online sessions. I will respond within 24 hours to arrange a time.</p>
             </div>
-            <div
-              class="rounded-3xl bg-gradient-to-br from-teal-soft/10 to-blue-gentle/10 p-8 text-center text-gray-600"
-            >
-              <a href="#contact" class="cta-button block px-8 py-3"> Book a Free Consultation </a>
-              <p class="mt-4 text-balance">I will respond within 24 hours to arrange a time.</p>
-              <p class="mt-4 flex items-center justify-center gap-2 text-sm font-medium">
-                <i class="fas fa-video text-teal-deep"></i>
-                <span>Online Sessions</span>
-              </p>
+            <div class="hero-why">
+              <p><strong>You might recognise some of this:</strong></p>
+              <ul class="ticks !grid">
+                <li>
+                  <svg
+                    viewBox="0 0 20 20"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2.25"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="m3.5 10.5 4.25 4.25L16.5 6" /></svg
+                  ><span>Feeling constantly under pressure or mentally exhausted</span>
+                </li>
+                <li>
+                  <svg
+                    viewBox="0 0 20 20"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2.25"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="m3.5 10.5 4.25 4.25L16.5 6" /></svg
+                  ><span>Struggling to switch off from work</span>
+                </li>
+                <li>
+                  <svg
+                    viewBox="0 0 20 20"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2.25"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="m3.5 10.5 4.25 4.25L16.5 6" /></svg
+                  ><span>Relationship difficulties or emotional distance</span>
+                </li>
+                <li>
+                  <svg
+                    viewBox="0 0 20 20"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2.25"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="m3.5 10.5 4.25 4.25L16.5 6" /></svg
+                  ><span>A sense of dissatisfaction despite outward success</span>
+                </li>
+                <li>
+                  <svg
+                    viewBox="0 0 20 20"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2.25"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="m3.5 10.5 4.25 4.25L16.5 6" /></svg
+                  ><span>Irritability, low mood, or feeling “flat”</span>
+                </li>
+                <li>
+                  <svg
+                    viewBox="0 0 20 20"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2.25"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="m3.5 10.5 4.25 4.25L16.5 6" /></svg
+                  ><span>Questioning where things are going or what comes next</span>
+                </li>
+              </ul>
             </div>
           </div>
+          <figure class="hero-photo scene">
+            <img
+              style="aspect-ratio: 4 / 3"
+              src="professionals-illustration.svg"
+              alt="Illustration of a person at a desk above the city, talking with a therapist on a video call"
+              width="1600"
+              height="1000"
+              fetchpriority="high"
+            />
+          </figure>
         </div>
       </section>
 
-      <!-- About me + How I Work (Grid) -->
-      <section class="py-20 bg-white">
-        <div class="max-w-7xl mx-auto px-6">
-          <div class="grid lg:grid-cols-[minmax(0,1fr)_24rem] lg:grid-rows-[auto_1fr] gap-x-16 gap-y-12">
-            <!-- About me -->
-            <div class="space-y-6 lg:max-w-2xl">
-              <h2 class="text-3xl font-bold text-gray-800">About me</h2>
-              <p class="text-lg text-gray-600 leading-relaxed">
-                <span class="font-bold text-gray-800">Dr. Sonia Sangalli is a Chartered Counselling Psychologist</span>
+      <section class="trust" aria-label="Professional registrations">
+        <div class="wrap">
+          <ul>
+            <li class="years"><b>20+ years</b> of clinical experience</li>
+            <li class="bps">
+              <a href="https://www.bps.org.uk/" target="_blank" rel="noopener noreferrer"
+                ><img
+                  src="bps-logo.webp"
+                  alt="The British Psychological Society, Chartered Psychologist"
+                  width="320"
+                  height="228"
+              /></a>
+            </li>
+            <li>
+              <a href="https://www.hcpc-uk.org/" target="_blank" rel="noopener noreferrer"
+                ><img src="hcpc.webp" alt="HCPC registered" width="222" height="228"
+              /></a>
+            </li>
+            <li>
+              <a href="https://www.babcp.com/" target="_blank" rel="noopener noreferrer"
+                ><img src="babcp.jpeg" alt="BABCP" width="206" height="137"
+              /></a>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="sec">
+        <div class="wrap">
+          <div class="split photo-left">
+            <img
+              class="portrait"
+              src="Dr-Sonia-Sangalli.webp"
+              alt="Dr Sonia Sangalli, Chartered Counselling Psychologist in London"
+              width="1111"
+              height="1416"
+              loading="lazy"
+            />
+            <div class="prose-site">
+              <h2 class="h2">About me</h2>
+              <p class="lede">
+                <strong class="font-semibold text-ink"
+                  >Dr. Sonia Sangalli is a Chartered Counselling Psychologist</strong
+                >
                 trained and based in London, UK with over 20 years' clinical experience including delivering workshops
                 for corporate organisations.
               </p>
-            </div>
-            <!-- Photo and credentials (same as homepage) -->
-            <div
-              class="grid gap-6 content-start md:grid-cols-2 md:items-center lg:grid-cols-1 w-full max-w-sm md:max-w-none mx-auto lg:col-start-2 lg:row-start-1 lg:row-span-2"
-            >
-              <div class="relative max-w-[18rem] sm:max-w-none mx-auto">
-                <div class="absolute inset-0 bg-gradient-to-br from-teal-soft/10 to-blue-gentle/10 rounded-3xl"></div>
-                <img
-                  src="Dr-Sonia-Sangalli.webp"
-                  alt="Dr. Sonia Sangalli - Chartered Counselling Psychologist in London"
-                  class="relative rounded-3xl shadow-xl w-full aspect-square object-cover object-top"
-                  width="1111"
-                  height="1416"
-                  loading="lazy"
-                />
-              </div>
-              <div class="bg-white rounded-2xl p-6 shadow-lg">
-                <div class="grid grid-cols-2 gap-4">
-                  <div class="text-center">
-                    <h3 class="font-semibold text-gray-800 text-base mb-2">Years of Experience</h3>
-                    <p class="text-3xl font-bold text-teal-deep">20+</p>
-                  </div>
-                  <div class="text-center">
-                    <h3 class="font-semibold text-gray-800 text-base mb-2">Specialisation</h3>
-                    <p class="text-3xl font-bold text-teal-deep">CBT</p>
-                  </div>
-                </div>
-                <div class="mt-6 pt-6 border-t border-gray-200">
-                  <img
-                    src="combined_logos.jpg"
-                    alt="Professional Accreditations - BPS Chartered, HCPC Registered, BABCP Accredited"
-                    class="w-full h-auto"
-                    width="1264"
-                    height="300"
-                    loading="lazy"
-                  />
-                </div>
-                <!-- Therapy Finder verified badge -->
-                <div class="mt-6 pt-6 border-t border-gray-200">
-                  <a
-                    href="https://therapyfinder.co.uk/therapists/dr-sonia-sangalli/?utm_source=tf_badge&amp;utm_medium=referral&amp;utm_campaign=badge"
-                    target="_blank"
-                    rel="noopener"
-                    title="Dr Sonia Sangalli is a verified therapist on Therapy Finder"
-                    class="block w-fit mx-auto rounded-full transition-opacity hover:opacity-85"
-                  >
-                    <img
-                      src="https://therapyfinder.co.uk/badge/zrzu6yvk/standard"
-                      alt="Verified therapist on Therapy Finder"
-                      width="192"
-                      height="42"
-                      loading="lazy"
-                      style="border: 0; max-width: 100%; height: auto"
-                    />
-                  </a>
-                </div>
-              </div>
-            </div>
-            <!-- How I work -->
-            <div class="space-y-6 lg:max-w-2xl">
-              <h2 class="text-3xl font-bold text-gray-800">How I work</h2>
-              <p class="text-lg text-gray-600 leading-relaxed">
+              <h2 class="h2">How I work</h2>
+              <p>
                 My approach is thoughtful, practical, and focused. We won't just talk in circles—we'll work to
                 understand what's going on beneath the surface and identify what needs to change.
               </p>
-              <p class="text-lg text-gray-600 leading-relaxed">I help people:</p>
-              <ul class="space-y-3">
-                <li class="flex items-start space-x-3">
-                  <i class="fas fa-arrow-right text-teal-deep mt-1 flex-shrink-0"></i>
-                  <span class="text-gray-600">Make sense of what they're feeling</span>
+              <p>I help people:</p>
+              <ul class="ticks">
+                <li>
+                  <svg
+                    viewBox="0 0 20 20"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2.25"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="m3.5 10.5 4.25 4.25L16.5 6" /></svg
+                  ><span>Make sense of what they're feeling</span>
                 </li>
-                <li class="flex items-start space-x-3">
-                  <i class="fas fa-arrow-right text-teal-deep mt-1 flex-shrink-0"></i>
-                  <span class="text-gray-600">Break unhelpful patterns</span>
+                <li>
+                  <svg
+                    viewBox="0 0 20 20"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2.25"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="m3.5 10.5 4.25 4.25L16.5 6" /></svg
+                  ><span>Break unhelpful patterns</span>
                 </li>
-                <li class="flex items-start space-x-3">
-                  <i class="fas fa-arrow-right text-teal-deep mt-1 flex-shrink-0"></i>
-                  <span class="text-gray-600">Improve relationships</span>
+                <li>
+                  <svg
+                    viewBox="0 0 20 20"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2.25"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="m3.5 10.5 4.25 4.25L16.5 6" /></svg
+                  ><span>Improve relationships</span>
                 </li>
-                <li class="flex items-start space-x-3">
-                  <i class="fas fa-arrow-right text-teal-deep mt-1 flex-shrink-0"></i>
-                  <span class="text-gray-600">Regain clarity, direction and a sense of control</span>
+                <li>
+                  <svg
+                    viewBox="0 0 20 20"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2.25"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="m3.5 10.5 4.25 4.25L16.5 6" /></svg
+                  ><span>Regain clarity, direction and a sense of control</span>
                 </li>
               </ul>
-              <div class="bg-gradient-to-r from-blue-50 to-teal-50 p-8 rounded-3xl">
-                <p class="text-lg text-gray-700 leading-relaxed italic">
-                  Many people I work with are used to handling things on their own. Therapy offers a space where you can
-                  step out of that, make sense of what's going on, and not have to carry everything alone.
-                </p>
-              </div>
             </div>
           </div>
+          <p class="voice after">
+            Many people I work with are used to handling things on their own. Therapy offers a space where you can step
+            out of that, make sense of what's going on, and not have to carry everything alone.
+          </p>
         </div>
       </section>
 
-      <!-- Session Fees -->
-      <section id="pricing" class="pb-20 bg-white scroll-mt-32" style="scroll-margin-top: 7rem">
-        <div class="max-w-7xl mx-auto px-6">
-          <div
-            class="flex flex-col gap-6 rounded-3xl bg-gradient-to-r from-blue-50 to-teal-50 p-8 sm:flex-row sm:items-center sm:gap-16"
-          >
-            <h2 class="text-3xl font-bold text-gray-800">Fees</h2>
-            <div class="flex flex-1 items-center justify-between gap-6">
+      <section id="pricing" class="pb-4 scroll-mt-28">
+        <div class="wrap">
+          <div class="fee-bar">
+            <h2 class="h2">Fees</h2>
+            <div class="fee">
               <div>
-                <h3 class="text-lg font-semibold text-gray-800">Individual Therapy</h3>
-                <p class="text-gray-600">50 minutes per session</p>
+                <h3>Individual Therapy</h3>
+                <p>50 minutes per session</p>
               </div>
-              <div class="text-right flex-shrink-0">
-                <div class="text-3xl font-bold text-blue-deep">£120</div>
-                <div class="text-sm text-gray-600">per session</div>
+              <div class="text-right">
+                <b>£120</b>
+                <p>per session</p>
               </div>
             </div>
           </div>
         </div>
       </section>
 
-      <!-- Book a Free Consultation -->
-      <section
-        id="contact"
-        class="py-20 bg-gradient-to-br from-gray-50 to-blue-50 scroll-mt-32"
-        style="scroll-margin-top: 7rem"
-      >
-        <div class="max-w-7xl mx-auto px-6">
-          <div class="mb-10">
-            <h2 class="text-3xl font-bold text-gray-800 mb-4">Book a Free Consultation</h2>
-            <p class="text-lg text-gray-600 leading-relaxed">
-              Book a free 15-minute consultation. I will respond within 24 hours to arrange a time.
-            </p>
-          </div>
-          <div class="grid lg:grid-cols-[minmax(0,1fr)_24rem] gap-x-16 gap-y-12 items-start">
-            <div class="bg-white rounded-2xl p-8 shadow-lg border">
-              <h3 class="text-2xl font-bold text-gray-800 mb-6">I'd like to book a free 15-minute consultation</h3>
-              <div
-                role="note"
-                aria-labelledby="feeNoticeTitle"
-                class="mb-6 rounded-xl border border-teal-200 bg-teal-50 p-4 text-sm leading-relaxed text-gray-800"
-              >
-                <p id="feeNoticeTitle" class="mb-1 font-semibold">Before you book</p>
+      <section id="contact" class="sec">
+        <div class="wrap">
+          <div class="book">
+            <div class="book-info deep">
+              <h2 class="h2">Book a Free Consultation</h2>
+              <p class="lede">
+                Book a free 15&#8209;minute consultation. I will respond within 24 hours to arrange a time.
+              </p>
+              <div class="who">
+                <img src="Dr-Sonia-Sangalli.webp" alt="" width="1111" height="1416" loading="lazy" />
+                <p><strong>Dr Sonia Sangalli, CPsychol</strong>Chartered Counselling Psychologist</p>
+              </div>
+              <dl class="facts">
+                <dt>Email</dt>
+                <dd><a class="link" href="mailto:hello@prudentiaps.com">hello@prudentiaps.com</a></dd>
+                <dt>Office location</dt>
+                <dd>Online</dd>
+                <dt>Session availability</dt>
+                <dd>Morning, afternoon, and evening appointments, Monday to Saturday.</dd>
+                <dd class="mt-2">Availability may vary depending on current bookings.</dd>
+              </dl>
+            </div>
+            <div>
+              <h3 class="h3">I'd like to book a free 15&#8209;minute consultation</h3>
+              <div role="note" aria-labelledby="feeNoticeTitle" class="notice">
+                <p id="feeNoticeTitle" class="font-semibold">Before you book</p>
                 <p>
-                  The 15-minute consultation is free. Ongoing individual sessions are
-                  <strong>£120</strong> (50 mins).
-                  <a
-                    href="#pricing"
-                    class="rounded text-teal-700 underline underline-offset-2 hover:text-teal-900 focus:outline-none focus:ring-2 focus:ring-teal-500 focus:ring-offset-2"
-                    >See full fees and insurance coverage</a
-                  >.
+                  The 15-minute consultation is free. Ongoing individual sessions are <strong>£120</strong>.
+                  <a class="link" href="#pricing">See full fees and insurance coverage</a>.
                 </p>
               </div>
-              <form action="https://api.web3forms.com/submit" method="POST" id="form" class="space-y-6">
+              <form action="https://api.web3forms.com/submit" method="POST" id="form">
                 <input type="hidden" name="access_key" value="682b29d2-eb1e-48de-8377-60447b9f871b" />
                 <input
                   type="hidden"
@@ -353,148 +389,75 @@
                   value="New Consultation Request from Prudentia Website (Professionals)"
                 />
                 <input type="hidden" name="from_name" value="Prudentia Website" />
-                <div class="grid md:grid-cols-2 gap-x-4 gap-y-6">
+                <div class="fields">
                   <div>
-                    <label for="firstName" class="block text-sm font-medium text-gray-700 mb-2">First Name</label>
-                    <input
-                      type="text"
-                      id="firstName"
-                      name="firstName"
-                      autocomplete="given-name"
-                      required
-                      class="w-full px-4 py-3 border border-gray-300 rounded-xl focus:ring-2 focus:ring-teal-deep focus:border-transparent transition-all duration-300"
-                    />
+                    <label for="firstName">First Name</label
+                    ><input type="text" id="firstName" name="firstName" autocomplete="given-name" required />
                   </div>
                   <div>
-                    <label for="lastName" class="block text-sm font-medium text-gray-700 mb-2">Last Name</label>
-                    <input
-                      type="text"
-                      id="lastName"
-                      name="lastName"
-                      autocomplete="family-name"
-                      required
-                      class="w-full px-4 py-3 border border-gray-300 rounded-xl focus:ring-2 focus:ring-teal-deep focus:border-transparent transition-all duration-300"
-                    />
-                  </div>
-                </div>
-                <div class="grid md:grid-cols-2 gap-x-4 gap-y-6">
-                  <div>
-                    <label for="email" class="block text-sm font-medium text-gray-700 mb-2">Email Address</label>
-                    <input
-                      type="email"
-                      id="email"
-                      name="email"
-                      autocomplete="email"
-                      required
-                      class="w-full px-4 py-3 border border-gray-300 rounded-xl focus:ring-2 focus:ring-teal-deep focus:border-transparent transition-all duration-300"
-                    />
+                    <label for="lastName">Last Name</label
+                    ><input type="text" id="lastName" name="lastName" autocomplete="family-name" required />
                   </div>
                   <div>
-                    <label for="phone" class="block text-sm font-medium text-gray-700 mb-2"
-                      >Phone Number (optional)</label
+                    <label for="email">Email Address</label
+                    ><input type="email" id="email" name="email" autocomplete="email" required />
+                  </div>
+                  <div>
+                    <label for="phone">Phone Number (optional)</label
+                    ><input type="tel" id="phone" name="phone" autocomplete="tel" />
+                  </div>
+                  <div class="full">
+                    <label for="message">Briefly describe what you'd like support with (optional)</label
+                    ><textarea
+                      rows="4"
+                      id="message"
+                      name="message"
+                      placeholder="Brief description of your concerns or goals..."
+                    ></textarea>
+                  </div>
+                  <button type="submit" id="submitBtn" class="cta-button full">
+                    <span id="btnText">Book a free consultation</span
+                    ><span id="btnLoading" class="hidden"
+                      ><svg
+                        class="mr-2 inline-block h-5 w-5 animate-spin"
+                        fill="none"
+                        viewBox="0 0 24 24"
+                        aria-hidden="true"
+                      >
+                        <circle
+                          class="opacity-25"
+                          cx="12"
+                          cy="12"
+                          r="10"
+                          stroke="currentColor"
+                          stroke-width="4"
+                        ></circle>
+                        <path
+                          class="opacity-75"
+                          fill="currentColor"
+                          d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4z"
+                        ></path></svg
+                      >Sending...</span
                     >
-                    <input
-                      type="tel"
-                      id="phone"
-                      name="phone"
-                      autocomplete="tel"
-                      class="w-full px-4 py-3 border border-gray-300 rounded-xl focus:ring-2 focus:ring-teal-deep focus:border-transparent transition-all duration-300"
-                    />
-                  </div>
+                  </button>
                 </div>
-                <div>
-                  <label for="message" class="block text-sm font-medium text-gray-700 mb-2"
-                    >Briefly describe what you'd like support with (optional)</label
-                  >
-                  <textarea
-                    rows="4"
-                    id="message"
-                    name="message"
-                    class="w-full px-4 py-3 border border-gray-300 rounded-xl focus:ring-2 focus:ring-teal-deep focus:border-transparent transition-all duration-300 placeholder:text-gray-500"
-                    placeholder="Brief description of your concerns or goals..."
-                  ></textarea>
-                </div>
-                <button type="submit" id="submitBtn" class="cta-button w-full py-4">
-                  <span id="btnText">Book a free consultation</span>
-                  <span id="btnLoading" class="hidden">
-                    <svg
-                      class="animate-spin inline-block h-5 w-5 text-white"
-                      xmlns="http://www.w3.org/2000/svg"
-                      fill="none"
-                      viewBox="0 0 24 24"
-                    >
-                      <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
-                      <path
-                        class="opacity-75"
-                        fill="currentColor"
-                        d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"
-                      ></path>
-                    </svg>
-                    Sending...
-                  </span>
-                </button>
               </form>
               <div id="formMessage" class="mt-4 hidden">
                 <div
                   id="successMessage"
                   role="status"
-                  class="bg-green-50 border border-green-200 text-green-800 px-4 py-3 rounded-xl hidden"
+                  class="hidden rounded-xl border border-green-200 bg-green-50 px-4 py-3 text-green-800"
                 >
                   <strong>Success!</strong> Thank you for your request. We'll get back to you within 24 hours.
                 </div>
                 <div
                   id="errorMessage"
                   role="alert"
-                  class="bg-red-50 border border-red-200 text-red-800 px-4 py-3 rounded-xl hidden"
+                  class="hidden rounded-xl border border-red-200 bg-red-50 px-4 py-3 text-red-800"
                 >
                   <strong>Error!</strong> Something went wrong. Please try again or email us directly at
                   hello@prudentiaps.com.
                 </div>
-              </div>
-            </div>
-            <div class="grid gap-8 content-start md:grid-cols-2 lg:grid-cols-1">
-              <div class="bg-white rounded-2xl p-8 border shadow-lg">
-                <h3 class="text-2xl font-bold text-gray-800 mb-6">Service Information</h3>
-                <div class="space-y-6">
-                  <div class="flex items-start space-x-4">
-                    <div
-                      class="w-12 h-12 rounded-full bg-gradient-to-r from-blue-deep to-teal-deep flex items-center justify-center flex-shrink-0"
-                    >
-                      <i class="fas fa-envelope text-white"></i>
-                    </div>
-                    <div>
-                      <h4 class="font-semibold text-gray-800">Email</h4>
-                      <p>
-                        <a href="mailto:hello@prudentiaps.com" class="text-teal-deep hover:text-blue-deep font-medium"
-                          >hello@prudentiaps.com</a
-                        >
-                      </p>
-                      <p class="text-sm text-gray-500">Response within 24 hours</p>
-                    </div>
-                  </div>
-                  <div class="flex items-start space-x-4">
-                    <div
-                      class="w-12 h-12 rounded-full bg-gradient-to-r from-teal-deep to-blue-deep flex items-center justify-center flex-shrink-0"
-                    >
-                      <i class="fas fa-location-dot text-white"></i>
-                    </div>
-                    <div>
-                      <h4 class="font-semibold text-gray-800">Office Location</h4>
-                      <p class="text-gray-600">Online</p>
-                    </div>
-                  </div>
-                </div>
-              </div>
-              <div class="bg-white rounded-2xl p-8 shadow-lg border">
-                <h3 class="text-2xl font-bold text-gray-800 mb-6">Session Availability</h3>
-                <ul class="text-gray-600 leading-relaxed space-y-2 list-disc pl-5">
-                  <li>Morning, afternoon, and evening appointments available</li>
-                  <li>Monday to Saturday</li>
-                  <li>Sunday sessions available by arrangement</li>
-                </ul>
-                <p class="text-gray-600 leading-relaxed italic mt-6">
-                  Availability may vary depending on current bookings.
-                </p>
               </div>
             </div>
           </div>
@@ -502,32 +465,22 @@
       </section>
     </main>
 
-    <!-- Footer -->
-    <footer class="bg-gray-900 text-white py-4">
-      <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row items-center justify-between gap-2">
-        <p class="text-gray-400 text-sm">&copy; 2026 Prudentia Psychological Services</p>
-        <div class="flex space-x-5">
-          <a href="/" class="inline-block py-2 text-gray-400 hover:text-teal-soft transition-colors text-sm"
-            >Main Site</a
-          >
-          <a href="/#services" class="inline-block py-2 text-gray-400 hover:text-teal-soft transition-colors text-sm"
-            >Services</a
-          >
-          <a
-            href="privacy-policy.html"
-            class="inline-block py-2 text-gray-400 hover:text-teal-soft transition-colors text-sm"
-            >Privacy</a
-          >
+    <footer class="site-foot slim">
+      <div class="wrap foot-end">
+        <p>&copy; 2027 Prudentia Psychological Services</p>
+
+        <div class="flex gap-6">
+          <a href="/">Main Site</a><a href="/#services">Services</a><a href="privacy-policy.html">Privacy</a>
         </div>
       </div>
     </footer>
 
     <!-- Cookie Consent Banner -->
-    <div id="cookieConsent" class="fixed bottom-0 left-0 right-0 bg-gray-900 text-white p-4 z-50 hidden">
+    <div id="cookieConsent" class="fixed bottom-0 left-0 right-0 bg-ink text-white p-4 z-50 hidden">
       <div class="max-w-7xl mx-auto md:px-6 flex flex-col md:flex-row md:items-center justify-between gap-3">
-        <p class="text-sm text-gray-300">
+        <p class="text-sm text-[#d6e4f2]">
           We use cookies for advertising measurement. See our
-          <a href="privacy-policy.html" class="text-teal-soft hover:text-blue-gentle underline">Privacy Policy</a>
+          <a href="privacy-policy.html" class="text-[#80c4f0] hover:text-white underline">Privacy Policy</a>
           for details.
         </p>
         <div class="grid grid-cols-2 gap-3 flex-shrink-0">
@@ -539,7 +492,7 @@
           </button>
           <button
             id="cookieAccept"
-            class="min-h-[44px] px-5 text-sm font-medium bg-teal-soft text-gray-900 rounded-lg hover:bg-teal-300 transition-colors"
+            class="min-h-[44px] px-5 text-sm font-medium bg-[#80c4f0] text-gray-900 rounded-lg hover:bg-[#a9d5f3] transition-colors"
           >
             Accept
           </button>
@@ -568,6 +521,6 @@
       })();
     </script>
 
-    <script src="form.js?v=2"></script>
+    <script src="form.js?v=3"></script>
   </body>
 </html>
