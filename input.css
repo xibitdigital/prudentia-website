@@ -743,6 +743,11 @@
     text-wrap: balance;
   }
 
+  /* The headline above already ends in blue */
+  .hero .stand-out {
+    color: #000;
+  }
+
   .quotes {
     display: grid;
     grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
