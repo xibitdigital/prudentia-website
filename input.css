@@ -745,7 +745,7 @@
 
   /* The headline above already ends in blue */
   .hero .stand-out {
-    color: #000;
+    color: var(--ink);
   }
 
   .quotes {
