@@ -761,6 +761,12 @@
     text-wrap: balance;
   }
 
+  /* A long line wraps beside the heading, and drops below it on a phone */
+  .sec-head.beside .stand-out {
+    flex: 1 1 18rem;
+    font-size: clamp(1.3rem, 2.1vw, 1.625rem);
+  }
+
   /* The headline above already ends in blue */
   .hero .stand-out {
     color: var(--ink);
