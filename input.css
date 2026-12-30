@@ -313,7 +313,7 @@
   }
 
   .hero.sub .hero-go p {
-    max-width: 17.75rem;
+    max-width: 15.5rem;
   }
 
   .hero.sub .h1 {
@@ -353,7 +353,13 @@
 
   .with-icon {
     display: flex;
+    align-items: center;
     gap: 0.6rem;
+    margin-top: 1.5rem;
+  }
+
+  .with-icon + .hero-go {
+    margin-top: 1.625rem;
   }
 
   .with-icon svg {
