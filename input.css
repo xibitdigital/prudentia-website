@@ -313,7 +313,7 @@
   }
 
   .hero.sub .hero-go p {
-    max-width: 15.5rem;
+    max-width: 17.75rem;
   }
 
   .hero.sub .h1 {
@@ -349,6 +349,18 @@
     max-width: 18rem;
     font-size: 1rem;
     line-height: 1.45;
+  }
+
+  .with-icon {
+    display: flex;
+    gap: 0.6rem;
+  }
+
+  .with-icon svg {
+    flex: none;
+    width: 1.5rem;
+    height: 1.5rem;
+    color: var(--brand);
   }
 
   .hero-note {
